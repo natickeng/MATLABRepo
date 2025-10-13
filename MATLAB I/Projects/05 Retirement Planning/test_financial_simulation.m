@@ -1,8 +1,8 @@
 % TESTBENCH FOR runFinancialSimulation
 %
 % This script serves as a test harness and example for the
-% runFinancialSimulation.m function. It defines a standard set of input
-% parameters, calls the simulation engine, and plots the results.
+% runFinancialSimulation.m function. It now includes parameters for a
+% multi-phase career growth model.
 
 % --- 1. Setup Environment ---
 clear;
@@ -18,14 +18,18 @@ params.contributionRate = 10;
 params.pctStocks = 60;
 params.pctBonds = 30;
 params.pctCash = 10;
-params.startYear = 5; % Example: Start investing in year 5
+params.startYear = 1;
+
+% NEW: Career Growth Parameters
+params.highGrowthEndYear = 15; % High growth for the first 15 years
+params.slowGrowthEndYear = 30; % Slow growth for the next 15 years
+params.highGrowthRate = 3;     % 3% real salary growth per year in high-growth phase
+params.slowGrowthRate = 1;     % 1% real salary growth per year in slow-growth phase
 
 fprintf('Test Parameters:\n');
 disp(params);
 
 % --- 3. Run the Simulation Engine ---
-% The function now returns TWO matrices: one for nominal (future) dollars
-% and one for real (inflation-adjusted) dollars. We will use the 'real' one.
 try
     [~, portfolio_histories_real] = runFinancialSimulation(params, num_years_to_simulate);
     fprintf('Simulation completed successfully.\n');
@@ -34,30 +38,37 @@ catch ME
 end
 
 % --- 4. Visualize the Results ---
-% A "spaghetti plot" showing all the possible outcomes in real dollars.
-
 % Convert portfolio values to millions for better readability
 portfolio_histories_in_millions = portfolio_histories_real / 1e6;
 
 figure;
 hold on;
-
 num_rows = size(portfolio_histories_in_millions, 1);
+years = 0:num_rows-1;
 
-% Plot each of the 100 simulation runs
+% --- PLOT ALL LINES AT ONCE (EFFICIENT METHOD) ---
+% Plot the entire matrix. MATLAB will handle each column as a separate line.
+plot(years, portfolio_histories_in_millions);
+
+% --- ALTERNATIVE METHOD: PLOT LINES INDIVIDUALLY (FOR STYLING) ---
+% This for-loop method is useful if you want to apply specific styling,
+% like semi-transparency, to each of the 100 simulation lines.
+%{
 for i = 1:size(portfolio_histories_in_millions, 2)
-    plot(0:num_rows-1, portfolio_histories_in_millions(:, i), 'Color', [0.5 0.5 1 0.3]);
+    plot(years, portfolio_histories_in_millions(:, i), 'Color', [0.5 0.5 1 0.3]);
 end
+%}
 
 % Calculate and plot the median outcome in millions
 median_history_in_millions = median(portfolio_histories_in_millions, 2);
-plot(0:num_rows-1, median_history_in_millions, 'k', 'LineWidth', 2.5);
+% Plot the median line on top, making it thick and black
+plot(years, median_history_in_millions, 'k', 'LineWidth', 2.5);
 
 hold off;
 grid on;
 title('Monte Carlo Simulation of Portfolio Growth (40 Years)');
-xlabel('Year');
 ylabel('Portfolio Value (Inflation-Adjusted Millions of $)');
+xlabel('Year');
 legend('', 'Median Outcome', 'Location', 'northwest');
 
 ax = gca;
