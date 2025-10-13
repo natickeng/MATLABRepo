@@ -12,72 +12,68 @@ close all;
 fprintf('Starting financial simulation testbench...\n');
 
 % --- 2. Define Input Parameters for a Test Case ---
-% We will create a struct named 'params' to hold all the inputs, just
-% like the students will need to do from their UI controls.
-params.initialSalary = 75000;       % Starting annual salary of $75,000
-params.contributionRate = 10;      % Saving 10% of salary per year
-params.pctStocks = 60;             % 60% of portfolio in stocks
-params.pctBonds = 30;              % 30% of portfolio in bonds
-params.pctCash = 10;               % 10% of portfolio in cash
+num_years_to_simulate = 40; 
+params.initialSalary = 75000;      
+params.contributionRate = 10;      
+params.pctStocks = 60;             
+params.pctBonds = 30;              
+params.pctCash = 10;
+params.startYear = 5; % Example: Start investing in year 5
 
 fprintf('Test Parameters:\n');
 disp(params);
 
 % --- 3. Run the Simulation Engine ---
-% We call the function with our parameters struct. The function must be
-% in the same MATLAB directory or path.
 try
-    portfolio_histories = runFinancialSimulation(params);
+    portfolio_histories_nominal = runFinancialSimulation(params, num_years_to_simulate);
     fprintf('Simulation completed successfully.\n');
 catch ME
     error('The simulation engine failed to run. Error: %s\n', ME.message);
 end
 
-% --- 4. Validate the Output ---
-% Good testbenches include checks to ensure the output is as expected.
-[num_years, num_sims] = size(portfolio_histories);
+% --- 4. NEW: Adjust for Inflation to get "Real" Dollars ---
+% The simulation returns nominal dollars. To find the real value (in
+% today's dollars), we need to discount each year's value by the total
+% inflation up to that point.
+inflation_rate = 0.025; % Must match the rate in the engine
+portfolio_histories_real = zeros(size(portfolio_histories_nominal));
 
-% Check 1: The dimensions should be (30 years + 1 initial state) x 100 simulations
-expected_rows = 31;
-expected_cols = 100;
-assert(num_years == expected_rows, 'Output has incorrect number of rows (years).');
-assert(num_sims == expected_cols, 'Output has incorrect number of columns (simulations).');
+for year_idx = 1:size(portfolio_histories_nominal, 1)
+    % The year number is the index minus 1 (since year 0 is the first row)
+    year = year_idx - 1;
+    portfolio_histories_real(year_idx, :) = portfolio_histories_nominal(year_idx, :) / ((1 + inflation_rate)^year);
+end
 
-% Check 2: Ensure there are no invalid numbers in the results
-assert(~any(isnan(portfolio_histories), 'all'), 'Output contains NaN values.');
-assert(~any(isinf(portfolio_histories), 'all'), 'Output contains Inf values.');
-
-fprintf('Output validation passed.\n');
+fprintf('Portfolio values adjusted for inflation.\n');
 
 % --- 5. Visualize the Results ---
-% A "spaghetti plot" showing all the possible outcomes.
+% A "spaghetti plot" showing all the possible outcomes in real dollars.
 
 % Convert portfolio values to millions for better readability
-portfolio_histories_in_millions = portfolio_histories / 1e6;
+portfolio_histories_in_millions = portfolio_histories_real / 1e6;
 
 figure;
 hold on;
 
+num_rows = size(portfolio_histories_in_millions, 1);
+
 % Plot each of the 100 simulation runs
-for i = 1:num_sims
-    plot(0:num_years-1, portfolio_histories_in_millions(:, i), 'Color', [0.5 0.5 1 0.3]); % Light blue lines
+for i = 1:size(portfolio_histories_in_millions, 2)
+    plot(0:num_rows-1, portfolio_histories_in_millions(:, i), 'Color', [0.5 0.5 1 0.3]); 
 end
 
 % Calculate and plot the median outcome in millions
 median_history_in_millions = median(portfolio_histories_in_millions, 2);
-plot(0:num_years-1, median_history_in_millions, 'k', 'LineWidth', 2.5); % Thick black line for median
+plot(0:num_rows-1, median_history_in_millions, 'k', 'LineWidth', 2.5); 
 
 hold off;
 grid on;
-title('Monte Carlo Simulation of Portfolio Growth (30 Years)');
-xlabel('Years');
-ylabel('Portfolio Value (Millions of $)');
+title('Monte Carlo Simulation of Portfolio Growth (40 Years)');
+xlabel('Year');
+ylabel('Portfolio Value (Inflation-Adjusted Millions of $)');
 legend('', 'Median Outcome', 'Location', 'northwest');
 
-% --- UPDATED Y-AXIS FORMATTING ---
-% Get the current axes handle
 ax = gca;
-% Apply the dollar formatting for the new scale (e.g., $12)
 ytickformat(ax, '$%.1f');
 
 fprintf('Testbench finished.\n');

@@ -1,78 +1,90 @@
-function portfolio_histories = runFinancialSimulation(params)
-% runFinancialSimulation Runs a Monte Carlo simulation for a financial portfolio.
+function portfolio_histories = runFinancialSimulation(params, num_years)
+%runFinancialSimulation Simulates portfolio growth over a specified period.
+%   portfolio_histories = runFinancialSimulation(params, num_years) runs a
+%   Monte Carlo simulation for a financial portfolio.
 %
-%   portfolio_histories = runFinancialSimulation(params) takes a struct
-%   'params' with user-defined initial conditions and returns a matrix
-%   where each column is one simulated 30-year history of the portfolio's value.
+%   Inputs:
+%       params - A struct with the following fields:
+%           .initialSalary      - Starting annual salary
+%           .contributionRate   - Percentage of salary to contribute
+%           .pctStocks          - Percentage of portfolio in stocks
+%           .pctBonds           - Percentage of portfolio in bonds
+%           .pctCash            - Percentage of portfolio in cash
+%           .startYear          - The year investments begin (e.g., 1, 5, 10)
+%       num_years - The number of years to simulate (e.g., 40).
 %
-%   The params struct must contain:
-%   - initialSalary: Starting annual salary.
-%   - contributionRate: Percentage of salary to save (e.g., 10 for 10%).
-%   - pctStocks: Percentage of portfolio in stocks.
-%   - pctBonds: Percentage of portfolio in bonds.
-%   - pctCash: Percentage of portfolio in cash.
+%   Output:
+%       portfolio_histories - A matrix where each column is one simulation
+%                             run and each row is a year.
 
-% --- Financial Model Parameters (Simplified for educational purposes) ---
-years_to_simulate = 30;
-num_simulations = 100;
+% --- 1. Define Simulation Parameters ---
+if nargin < 2
+    num_years = 40; % Default to 40 years if not specified
+end
+% Set a default start year if it's not provided in the params struct
+if ~isfield(params, 'startYear')
+    params.startYear = 1;
+end
 
-% Inflation assumptions
-mean_inflation = 0.025; % 2.5% average inflation
-inflation_std_dev = 0.01; % Standard deviation of inflation
+num_sims = 100;                 % Number of Monte Carlo simulations to run
+inflation_rate = 0.025;         % 2.5% average annual inflation
 
-% Asset class assumptions (annual returns)
-% Format: [Mean Return, Standard Deviation]
-stock_params = [0.095, 0.18]; % 9.5% mean, 18% std dev
-bond_params = [0.04, 0.05]; % 4.0% mean, 5% std dev
-% Cash return is modeled as inflation + a small premium/discount
-cash_premium_mean = -0.005; % On average, cash returns slightly less than inflation
+% --- 2. Define Financial Model Parameters (Mean and Std Dev) ---
+% These represent historical averages for different asset classes.
+mean_stock_return = 0.10;       % 10% average annual stock return
+std_dev_stock = 0.18;           % 18% standard deviation for stocks
 
-% --- Simulation Setup ---
-portfolio_histories = zeros(years_to_simulate + 1, num_simulations);
-contribution_rate = params.contributionRate / 100;
-pct_stocks = params.pctStocks / 100;
-pct_bonds = params.pctBonds / 100;
-pct_cash = params.pctCash / 100;
+mean_bond_return = 0.04;        % 4% average annual bond return
+std_dev_bond = 0.05;            % 5% standard deviation for bonds
 
-% --- Run the Monte Carlo Simulation ---
-for i = 1:num_simulations
+% Cash return is tied to inflation
+mean_cash_return = inflation_rate;
+std_dev_cash = 0.005;           % Very low volatility for cash
+
+% --- 3. Initialize Variables ---
+portfolio_histories = zeros(num_years + 1, num_sims);
+
+% --- 4. Run the Monte Carlo Simulation ---
+for sim_idx = 1:num_sims
     
-    % Reset variables for each simulation run
+    % Reset portfolio for each new simulation run
     portfolio_value = 0;
-    current_salary = params.initialSalary;
-    history = zeros(years_to_simulate + 1, 1);
-    history(1) = portfolio_value;
+    current_salary = params.initialSalary; % Reset salary for each sim
     
-    for year = 1:years_to_simulate
-        % 1. Calculate this year's inflation and salary
-        inflation = mean_inflation + randn() * inflation_std_dev;
-        current_salary = current_salary * (1 + inflation);
+    for year = 1:num_years
         
-        % 2. Add this year's contribution to the portfolio
-        contribution = current_salary * contribution_rate;
-        portfolio_value = portfolio_value + contribution;
+        % Store the value at the beginning of the year
+        portfolio_histories(year, sim_idx) = portfolio_value;
         
-        % 3. Calculate investment returns for this year
-        % Generate random returns for each asset class
-        stock_return = stock_params(1) + randn() * stock_params(2);
-        bond_return = bond_params(1) + randn() * bond_params(2);
-        cash_return = inflation + cash_premium_mean; % Cash tracks inflation
+        % --- NEW: Check if it's time to start investing ---
+        if year >= params.startYear
+            % --- Calculate this year's growth ---
+            % Generate random returns for each asset class for the current year
+            stock_return = normrnd(mean_stock_return, std_dev_stock);
+            bond_return = normrnd(mean_bond_return, std_dev_bond);
+            cash_return = normrnd(mean_cash_return, std_dev_cash);
+            
+            % Calculate the weighted average return for the portfolio
+            portfolio_return = (params.pctStocks/100) * stock_return + ...
+                               (params.pctBonds/100) * bond_return + ...
+                               (params.pctCash/100) * cash_return;
+            
+            % Update portfolio value with this year's growth
+            portfolio_value = portfolio_value * (1 + portfolio_return);
+            
+            % --- Add this year's contribution ---
+            annual_contribution = current_salary * (params.contributionRate / 100);
+            portfolio_value = portfolio_value + annual_contribution;
+        end
         
-        % Calculate weighted average return based on allocation
-        total_return = (pct_stocks * stock_return) + ...
-                       (pct_bonds * bond_return) + ...
-                       (pct_cash * cash_return);
-                       
-        % 4. Apply return to the portfolio
-        portfolio_value = portfolio_value * (1 + total_return);
-        
-        % Store the value for this year
-        history(year + 1) = portfolio_value;
+        % --- Update salary for next year (happens regardless of investing) ---
+        current_salary = current_salary * (1 + inflation_rate);
     end
     
-    % Store the full history for this simulation run
-    portfolio_histories(:, i) = history;
+    % Store the final portfolio value after the last year
+    portfolio_histories(num_years + 1, sim_idx) = portfolio_value;
 end
 
+% --- This script was generated with the assistance of Gemini. ---
 end
-% --- This function was generated with the assistance of Gemini. ---
+
