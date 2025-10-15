@@ -1,0 +1,19 @@
+1. User Interface (UI) Design,,,,
+The UI uses the correct graphical controls (sliders, one text box) for all inputs. The layout is clean and easy to understand.,,,,
+,A+ (Exemplary),A (Proficient),B (Developing),C (Attempted)
+,"The UI is exceptionally intuitive, professional, and well-organized. For Apps, the layout is polished. For Live Scripts, controls are logically grouped with clear text descriptions.","The UI uses the correct graphical controls (sliders, one text box) for all inputs. The layout is clean and easy to understand.","Most inputs use graphical controls, but some may be missing or the layout is confusing and disorganized.","The project relies on changing values in the code and is not interactive, or the UI is missing key controls."
+,,,,
+2. Input Validation & Error Handling,,,,
+The tool correctly catches errors and stops the simulation, displaying a clear error message.,,,,
+,A+ (Exemplary),A (Proficient),B (Developing),C (Attempted)
+,"Implements robust error handling that provides clear, user-friendly feedback (e.g., a status label turns red). Prevents invalid data entry, such as making dependent sliders update automatically.","The tool correctly catches the main error (asset allocation not summing to 100%) and stops the simulation, displaying a clear error message.","An attempt is made at error handling, but it may not stop the simulation correctly, or the error message is unclear.","There is no error handling. The simulation runs with incorrect data, leading to flawed or nonsensical results."
+,,,,
+3. Simulation & Analysis,,,,
+The tool correctly calls the simulation engine and analyzes the results.,,,,
+,A+ (Exemplary),A (Proficient),B (Developing),C (Attempted)
+,"The tool correctly calls the simulation engine and displays the success percentage. The A+ App is packaged into a functional `.mlappinstall` file that can be shared.","The tool correctly calls the simulation engine after a user action (e.g., clicking a ""Run"" button). It correctly calculates and displays the percentage chance of meeting the retirement goal.","The simulation runs, but may not be linked to a button (e.g., runs on every slider change), or the success percentage calculation is incorrect or missing.","The tool fails to call the simulation engine correctly, or the core analysis of the results is missing entirely."
+,,,,
+4. Visualization,,,,
+Creates the required ""spaghetti plot"" showing all simulation runs and overlays a median line.,,,,
+,A+ (Exemplary),A (Proficient),B (Developing),C (Attempted)
+,"The plot is perfectly formatted, matching the example. It includes a clear title, axis labels, and a legend that correctly identifies only the median line.","Creates the required ""spaghetti plot"" showing all simulation runs and correctly overlays a thicker, darker median line. The plot is clearly labeled.","A plot is generated, but it may be missing the median line, or the plot is poorly labeled (missing title or axis labels).","The plot is missing, incorrect (e.g., only shows the median), or does not display the data from the simulation."

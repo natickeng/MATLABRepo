@@ -1,80 +1,48 @@
-% TESTBENCH FOR runFinancialSimulation
-%
-% This script serves as a test harness and example for the
-% runFinancialSimulation.m function. It now includes parameters for a
-% multi-phase career growth model.
+% Add the folder containing our simulation engine to the MATLAB path
+addpath('retirementRelease');
 
-% --- 1. Setup Environment ---
-clear;
-clc;
-close all;
+% This struct holds all the inputs for the simulation engine.
+% Note: All percentages and rates are provided as whole numbers (e.g., 10 for 10%).
+%       All years are relative to the start of the 40-year simulation.
+params = struct();
 
-fprintf('Starting financial simulation testbench...\n');
+params.initialSalary = 75000;       % Starting annual salary
+params.contributionRate = 10;       % Saving 10% of salary
+params.startYear = 1;               % Start investing in Year 1 (immediately)
+params.pctStocks = 60;              % 60% of portfolio in stocks
+params.pctBonds = 30;               % 30% of portfolio in bonds
+params.pctCash = 10;                % 10% of portfolio in cash
+params.highGrowthEndYear = 15;      % High-growth career phase ends in Year 15
+params.highGrowthRate = 3;          % 3% real salary growth during this phase
+params.slowGrowthEndYear = 30;      % Slow-growth career phase ends in Year 30
+params.slowGrowthRate = 1;          % 1% real salary growth during this phase
 
-% --- 2. Define Input Parameters for a Test Case ---
-num_years_to_simulate = 40;
-params.initialSalary = 75000;
-params.contributionRate = 10;
-params.pctStocks = 60;
-params.pctBonds = 30;
-params.pctCash = 10;
-params.startYear = 1;
 
-% NEW: Career Growth Parameters
-params.highGrowthEndYear = 15; % High growth for the first 15 years
-params.slowGrowthEndYear = 30; % Slow growth for the next 15 years
-params.highGrowthRate = 3;     % 3% real salary growth per year in high-growth phase
-params.slowGrowthRate = 1;     % 1% real salary growth per year in slow-growth phase
+% Call the simulation and get the inflation-adjusted results
+[~, real_portfolio_values] = runFinancialSimulation(params, 40);
 
-fprintf('Test Parameters:\n');
-disp(params);
-
-% --- 3. Run the Simulation Engine ---
-try
-    [~, portfolio_histories_real] = runFinancialSimulation(params, num_years_to_simulate);
-    fprintf('Simulation completed successfully.\n');
-catch ME
-    error('The simulation engine failed to run. Error: %s\n', ME.message);
-end
-
-% --- 4. Visualize the Results ---
-% Convert portfolio values to millions for better readability
-portfolio_histories_in_millions = portfolio_histories_real / 1e6;
-
+% --- Plot the Results ---
 figure;
 hold on;
-num_rows = size(portfolio_histories_in_millions, 1);
-years = 0:num_rows-1;
 
-% --- PLOT ALL LINES AT ONCE (EFFICIENT METHOD) ---
-% Plot the entire matrix. MATLAB will handle each column as a separate line.
-plot(years, portfolio_histories_in_millions);
+% Convert to millions for readability
+real_portfolio_in_millions = real_portfolio_values / 1e6;
+years = 0:40;
 
-% --- ALTERNATIVE METHOD: PLOT LINES INDIVIDUALLY (FOR STYLING) ---
-% This for-loop method is useful if you want to apply specific styling,
-% like semi-transparency, to each of the 100 simulation lines.
-%{
-for i = 1:size(portfolio_histories_in_millions, 2)
-    plot(years, portfolio_histories_in_millions(:, i), 'Color', [0.5 0.5 1 0.3]);
-end
-%}
+% Plot all 100 simulation runs
+plot(years, real_portfolio_in_millions, 'Color', [0.5 0.5 1 0.3]);
 
-% Calculate and plot the median outcome in millions
-median_history_in_millions = median(portfolio_histories_in_millions, 2);
-% Plot the median line on top, making it thick and black
-plot(years, median_history_in_millions, 'k', 'LineWidth', 2.5);
+% Plot the median outcome and get a handle to the plot object
+median_plot = plot(years, median(real_portfolio_in_millions, 2), 'k', 'LineWidth', 2.5);
 
 hold off;
 grid on;
-title('Monte Carlo Simulation of Portfolio Growth (40 Years)');
-ylabel('Portfolio Value (Inflation-Adjusted Millions of $)');
+title('Retirement Simulation (40 Years)');
 xlabel('Year');
-legend('', 'Median Outcome', 'Location', 'northwest');
+ylabel('Portfolio Value (Inflation-Adjusted Millions of $)');
 
+% Use the plot handle to correctly label only the median line
+legend(median_plot, 'Median Outcome', 'Location', 'northwest');
 ax = gca;
 ytickformat(ax, '$%.1f');
-
-fprintf('Testbench finished.\n');
-
-% --- This script was generated with the assistance of Gemini. ---
 
