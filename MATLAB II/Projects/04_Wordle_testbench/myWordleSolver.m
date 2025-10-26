@@ -1,4 +1,4 @@
-function numGuesses = myWordleSolver(solution,wordstr, matchCodes,initProb, ~)
+function numGuesses = myWordleSolver(solution,wordstr, matchCodes,initProb)
     numGuesses = 1;
     remaining = 1:numel(wordstr);
     guessList = strings(1,20);

@@ -24,7 +24,7 @@ fprintf('Starting Wordlebot Testbench...\n');
 % Conditionally load data only if it's not already in the workspace.
 if ~exist('wordstr', 'var') || ~exist('matchCodes', 'var') || ~exist('initProb', 'var') || ~exist('solutions', 'var')
     fprintf('Data not in workspace. Loading from WordleData.mat...\n');
-    load('WordleData.mat', 'wordstr', 'matchCodes', 'initProb', 'solutions');
+    load('WordleData.mat', 'wordstr', 'matchCodes', 'initProb');
 else
     fprintf('Using existing data from workspace.\n');
 end
