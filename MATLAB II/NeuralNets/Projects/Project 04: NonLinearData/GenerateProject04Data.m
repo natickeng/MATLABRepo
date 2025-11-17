@@ -108,8 +108,8 @@ grid_y_norm = (grid_y - mu(2)) / sigma(2);
 linear_plane = weight_vec(1) + (weight_vec(2) * grid_x_norm) + (weight_vec(3) * grid_y_norm);
 
 % Plot the contour line where the plane's height is exactly 0
-contour(grid_x, grid_y, linear_plane, [0 0], ...
-        'k-', 'LineWidth', 3, 'DisplayName', 'Failed Linear Boundary (P2 Model)');
+%contour(grid_x, grid_y, linear_plane, [0 0], ...
+%        'k-', 'LineWidth', 3, 'DisplayName', 'Failed Linear Boundary (P2 Model)');
 
 % --- Formatting ---
 title('Project 4: The "Unwinnable" Non-Linear Dataset');
