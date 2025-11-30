@@ -1,0 +1,900 @@
+YEAR,ORG_CODE,ORG_NAME,ORG_TYPE,EXCEEDS,MEETS,PARTIAL,FAIL,AVGSCORE
+2024,4450000,Abby Kelley Foster Charter Public (District),Charter District,13,40,28,0,509.11
+2023,4450000,Abby Kelley Foster Charter Public (District),Charter District,14,37,30,0,509.26
+2022,4450000,Abby Kelley Foster Charter Public (District),Charter District,9,45,35,4,504.66
+2024,10000,Abington,Public School District,3,44,63,10,494.58
+2023,10000,Abington,Public School District,11,37,59,8,498.04
+2022,10000,Abington,Public School District,9,55,61,10,500.33
+2024,4120000,Academy Of the Pacific Rim Charter Public (District),Charter District,0,10,37,6,485.19
+2023,4120000,Academy Of the Pacific Rim Charter Public (District),Charter District,1,13,38,2,488.17
+2022,4120000,Academy Of the Pacific Rim Charter Public (District),Charter District,0,6,46,18,479.71
+2024,6000000,Acton-Boxborough,Public School District,186,160,45,8,524.09
+2023,6000000,Acton-Boxborough,Public School District,156,159,44,8,525.68
+2022,6000000,Acton-Boxborough,Public School District,152,187,50,10,521.42
+2024,4300000,Advanced Math and Science Academy Charter (District),Charter District,33,66,31,1,516.02
+2023,4300000,Advanced Math and Science Academy Charter (District),Charter District,29,73,26,0,515.72
+2022,4300000,Advanced Math and Science Academy Charter (District),Charter District,30,79,18,5,516.18
+2024,50000,Agawam,Public School District,17,96,138,11,498.51
+2023,50000,Agawam,Public School District,23,71,125,13,497.89
+2022,50000,Agawam,Public School District,7,80,126,21,496.18
+2024,70000,Amesbury,Public School District,9,48,48,10,500.91
+2023,70000,Amesbury,Public School District,10,45,35,15,500.41
+2022,70000,Amesbury,Public School District,10,57,40,12,503.08
+2024,6050000,Amherst-Pelham,Public School District,46,88,51,16,509.53
+2023,6050000,Amherst-Pelham,Public School District,7,89,70,17,501.15
+2022,6050000,Amherst-Pelham,Public School District,20,98,60,14,506.16
+2024,90000,Andover,Public School District,109,167,104,12,514.23
+2023,90000,Andover,Public School District,82,168,128,10,509.89
+2022,90000,Andover,Public School District,38,187,154,17,506.3
+2024,35090000,Argosy Collegiate Charter School (District),Charter District,0,14,44,5,485.02
+2023,35090000,Argosy Collegiate Charter School (District),Charter District,1,11,31,2,492.53
+2022,35090000,Argosy Collegiate Charter School (District),Charter District,1,10,33,6,487.42
+2024,100000,Arlington,Public School District,118,167,76,8,518.31
+2023,100000,Arlington,Public School District,83,171,85,8,513.98
+2022,100000,Arlington,Public School District,27,195,114,12,507.86
+2024,6100000,Ashburnham-Westminster,Public School District,1,74,79,4,497.22
+2023,6100000,Ashburnham-Westminster,Public School District,6,57,73,6,498.91
+2022,6100000,Ashburnham-Westminster,Public School District,8,60,68,10,501.13
+2024,140000,Ashland,Public School District,30,113,53,11,508.47
+2023,140000,Ashland,Public School District,34,107,42,11,511.64
+2022,140000,Ashland,Public School District,13,97,62,13,504.75
+2024,8010000,Assabet Valley Regional Vocational Technical,Public School District,11,105,99,44,493.97
+2023,8010000,Assabet Valley Regional Vocational Technical,Public School District,15,109,114,34,496.77
+2022,8010000,Assabet Valley Regional Vocational Technical,Public School District,10,108,134,20,495.84
+2024,6150000,Athol-Royalston,Public School District,1,11,63,12,484.46
+2023,6150000,Athol-Royalston,Public School District,1,27,45,16,487.9
+2022,6150000,Athol-Royalston,Public School District,1,31,39,11,493.24
+2024,4910000,Atlantis Charter (District),Charter District,2,12,28,7,486.55
+2023,4910000,Atlantis Charter (District),Charter District,1,10,42,8,484
+2022,4910000,Atlantis Charter (District),Charter District,0,4,31,14,478.33
+2024,160000,Attleboro,Public School District,30,153,253,34,495.76
+2023,160000,Attleboro,Public School District,31,173,228,34,497.31
+2022,160000,Attleboro,Public School District,16,187,168,37,500.5
+2024,170000,Auburn,Public School District,21,84,66,2,504.93
+2023,170000,Auburn,Public School District,10,61,79,9,498.69
+2022,170000,Auburn,Public School District,15,77,56,8,506.29
+2024,180000,Avon,Public School District,0,5,28,12,479.31
+2023,180000,Avon,Public School District,5,21,23,8,498.13
+2022,180000,Avon,Public School District,1,14,18,7,494.23
+2024,6160000,Ayer Shirley School District,Public School District,12,48,30,2,507.98
+2023,6160000,Ayer Shirley School District,Public School District,9,39,52,5,498.95
+2022,6160000,Ayer Shirley School District,Public School District,7,38,30,9,501.59
+2024,200000,Barnstable,Public School District,15,80,115,76,487.72
+2023,200000,Barnstable,Public School District,12,108,121,36,495.13
+2022,200000,Barnstable,Public School District,8,93,111,61,491.64
+2024,35020000,Baystate Academy Charter Public School (District),Charter District,0,5,25,9,480.67
+2023,35020000,Baystate Academy Charter Public School (District),Charter District,0,10,27,13,482.68
+2022,35020000,Baystate Academy Charter Public School (District),Charter District,0,8,27,20,479.85
+2024,230000,Bedford,Public School District,79,71,52,0,519.98
+2023,230000,Bedford,Public School District,54,93,55,2,516
+2022,230000,Bedford,Public School District,19,96,59,11,507.02
+2024,240000,Belchertown,Public School District,18,66,34,9,506.89
+2023,240000,Belchertown,Public School District,34,60,37,8,510.99
+2022,240000,Belchertown,Public School District,45,61,35,6,515.29
+2024,250000,Bellingham,Public School District,8,60,70,9,497.99
+2023,250000,Bellingham,Public School District,1,54,70,7,495.54
+2022,250000,Bellingham,Public School District,5,52,64,15,498.04
+2024,260000,Belmont,Public School District,199,100,45,4,531.77
+2023,260000,Belmont,Public School District,124,144,58,8,521.04
+2022,260000,Belmont,Public School District,86,150,60,16,515.95
+2024,4140000,Berkshire Arts and Technology Charter Public (District),Charter District,4,14,15,2,498.4
+2023,4140000,Berkshire Arts and Technology Charter Public (District),Charter District,1,13,18,5,494.16
+2022,4140000,Berkshire Arts and Technology Charter Public (District),Charter District,0,14,19,6,490.92
+2024,6180000,Berkshire Hills,Public School District,11,52,29,10,505.03
+2023,6180000,Berkshire Hills,Public School District,23,55,28,9,508.25
+2022,6180000,Berkshire Hills,Public School District,10,57,20,7,509.46
+2024,6200000,Berlin-Boylston,Public School District,22,37,10,1,520.09
+2023,6200000,Berlin-Boylston,Public School District,14,32,13,2,516.21
+2022,6200000,Berlin-Boylston,Public School District,13,48,14,3,515.25
+2024,300000,Beverly,Public School District,42,131,97,24,503.98
+2023,300000,Beverly,Public School District,36,118,99,30,502.39
+2022,300000,Beverly,Public School District,26,110,103,34,501.65
+2024,310000,Billerica,Public School District,46,137,82,8,509.73
+2023,310000,Billerica,Public School District,43,137,86,5,508.91
+2022,310000,Billerica,Public School District,29,135,60,18,507.55
+2024,8050000,Blackstone Valley Regional Vocational Technical,Public School District,29,163,96,4,507.56
+2023,8050000,Blackstone Valley Regional Vocational Technical,Public School District,49,164,83,7,510.63
+2022,8050000,Blackstone Valley Regional Vocational Technical,Public School District,38,181,81,3,509.78
+2024,6220000,Blackstone-Millville,Public School District,7,39,39,10,500.57
+2023,6220000,Blackstone-Millville,Public School District,4,27,53,5,494.68
+2022,6220000,Blackstone-Millville,Public School District,0,24,53,8,492
+2024,8060000,Blue Hills Regional Vocational Technical,Public School District,12,95,99,12,499.35
+2023,8060000,Blue Hills Regional Vocational Technical,Public School District,23,110,77,8,505.08
+2022,8060000,Blue Hills Regional Vocational Technical,Public School District,11,90,111,11,497.13
+2024,350000,Boston,Public School District,216,760,1354,565,491.32
+2023,350000,Boston,Public School District,220,724,1409,545,491.14
+2022,350000,Boston,Public School District,117,692,1292,681,488.11
+2024,4490000,Boston Collegiate Charter (District),Charter District,1,27,30,1,498.25
+2023,4490000,Boston Collegiate Charter (District),Charter District,2,24,36,10,493.07
+2022,4490000,Boston Collegiate Charter (District),Charter District,1,12,39,15,486.25
+2024,4110000,Boston Green Academy Horace Mann Charter School (District),Charter District,1,9,33,16,480.97
+2023,4110000,Boston Green Academy Horace Mann Charter School (District),Charter District,0,2,46,17,475.97
+2022,4110000,Boston Green Academy Horace Mann Charter School (District),Charter District,0,3,30,28,473.53
+2024,4160000,Boston Preparatory Charter Public (District),Charter District,0,11,61,8,482.33
+2023,4160000,Boston Preparatory Charter Public (District),Charter District,3,24,56,11,489.43
+2022,4160000,Boston Preparatory Charter Public (District),Charter District,0,27,56,21,490.16
+2024,360000,Bourne,Public School District,8,30,31,1,503.46
+2023,360000,Bourne,Public School District,3,14,38,9,489.56
+2022,360000,Bourne,Public School District,0,24,44,18,490.11
+2024,400000,Braintree,Public School District,99,164,96,16,513.04
+2023,400000,Braintree,Public School District,71,195,117,15,510.34
+2022,400000,Braintree,Public School District,55,142,136,13,506.43
+2024,6250000,Bridgewater-Raynham,Public School District,27,147,139,16,501.56
+2023,6250000,Bridgewater-Raynham,Public School District,22,134,165,32,497.09
+2022,6250000,Bridgewater-Raynham,Public School District,12,128,122,22,501.02
+2024,9100000,Bristol County Agricultural,Public School District,13,61,81,1,501.6
+2023,9100000,Bristol County Agricultural,Public School District,11,51,85,3,498.59
+2022,9100000,Bristol County Agricultural,Public School District,3,56,40,7,501.93
+2024,8100000,Bristol-Plymouth Regional Vocational Technical,Public School District,20,156,138,4,502.08
+2023,8100000,Bristol-Plymouth Regional Vocational Technical,Public School District,17,115,163,14,496.81
+2022,8100000,Bristol-Plymouth Regional Vocational Technical,Public School District,9,119,153,29,497.49
+2024,440000,Brockton,Public School District,19,136,344,228,482.53
+2023,440000,Brockton,Public School District,17,155,417,281,482.22
+2022,440000,Brockton,Public School District,12,130,291,209,483.03
+2024,4280000,Brooke Charter School (District),Charter District,24,75,32,0,513.1
+2023,4280000,Brooke Charter School (District),Charter District,13,74,42,2,508.66
+2022,4280000,Brooke Charter School (District),Charter District,20,73,28,2,514.41
+2024,460000,Brookline,Public School District,192,174,85,20,521.49
+2023,460000,Brookline,Public School District,138,252,105,10,515.98
+2022,460000,Brookline,Public School District,49,242,153,20,508.98
+2024,480000,Burlington,Public School District,28,89,64,12,506.09
+2023,480000,Burlington,Public School District,45,90,69,12,508.84
+2022,480000,Burlington,Public School District,36,94,43,13,510.43
+2024,490000,Cambridge,Public School District,42,155,199,31,499.94
+2023,490000,Cambridge,Public School District,59,170,161,31,503.63
+2022,490000,Cambridge,Public School District,28,139,154,42,499.09
+2024,500000,Canton,Public School District,59,115,68,7,512.21
+2023,500000,Canton,Public School District,56,89,55,8,513.22
+2022,500000,Canton,Public School District,37,89,61,16,508.48
+2024,8150000,Cape Cod Regional Vocational Technical,Public School District,14,79,67,1,504.63
+2023,8150000,Cape Cod Regional Vocational Technical,Public School District,10,72,76,3,499.59
+2022,8150000,Cape Cod Regional Vocational Technical,Public School District,2,51,77,14,493.56
+2024,520000,Carver,Public School District,2,23,46,3,494.24
+2023,520000,Carver,Public School District,0,25,61,2,491.18
+2022,520000,Carver,Public School District,3,22,69,5,492.79
+2024,6350000,Central Berkshire,Public School District,9,51,40,4,503.27
+2023,6350000,Central Berkshire,Public School District,10,41,56,14,495.69
+2022,6350000,Central Berkshire,Public School District,12,64,50,6,504.68
+2024,560000,Chelmsford,Public School District,71,162,87,19,510.95
+2023,560000,Chelmsford,Public School District,49,149,100,19,508.42
+2022,560000,Chelmsford,Public School District,57,168,94,21,508.88
+2024,570000,Chelsea,Public School District,6,68,184,115,480.51
+2023,570000,Chelsea,Public School District,7,53,142,136,478.39
+2022,570000,Chelsea,Public School District,12,64,129,86,486.81
+2024,610000,Chicopee,Public School District,16,151,228,104,489.29
+2023,610000,Chicopee,Public School District,11,120,260,88,488.96
+2022,610000,Chicopee,Public School District,18,128,232,72,490.83
+2024,4370000,City on a Hill Charter Public School (District),Charter District,0,4,15,5,482.75
+2023,4370000,City on a Hill Charter Public School (District),Charter District,1,0,22,10,476.3
+2022,4370000,City on a Hill Charter Public School (District),Charter District,0,1,20,16,473.49
+2024,640000,Clinton,Public School District,5,37,83,12,492.1
+2023,640000,Clinton,Public School District,1,34,63,9,490.1
+2022,640000,Clinton,Public School District,1,31,70,26,486.45
+2024,4380000,Codman Academy Charter Public (District),Charter District,0,5,20,7,482.38
+2023,4380000,Codman Academy Charter Public (District),Charter District,0,4,22,10,478.75
+2022,4380000,Codman Academy Charter Public (District),Charter District,0,4,24,8,482.53
+2024,650000,Cohasset,Public School District,19,65,23,0,511.74
+2023,650000,Cohasset,Public School District,21,55,24,1,515.64
+2022,650000,Cohasset,Public School District,9,54,36,1,508.9
+2024,35030000,Collegiate Charter School of Lowell (District),Charter District,1,21,26,8,492.38
+2023,35030000,Collegiate Charter School of Lowell (District),Charter District,2,14,25,4,489
+2022,35030000,Collegiate Charter School of Lowell (District),Charter District,0,6,9,6,490.05
+2024,4360000,Community Charter School of Cambridge (District),Charter District,2,11,8,1,504.5
+2023,4360000,Community Charter School of Cambridge (District),Charter District,0,16,20,0,496.72
+2022,4360000,Community Charter School of Cambridge (District),Charter District,0,16,31,2,496.69
+2024,6400000,Concord-Carlisle,Public School District,100,153,42,8,518.56
+2023,6400000,Concord-Carlisle,Public School District,102,132,60,11,518.5
+2022,6400000,Concord-Carlisle,Public School District,103,147,58,8,520.09
+2024,710000,Danvers,Public School District,13,75,68,9,501.46
+2023,710000,Danvers,Public School District,10,77,69,15,499.23
+2022,710000,Danvers,Public School District,15,91,86,13,502.75
+2024,720000,Dartmouth,Public School District,21,102,94,7,503.94
+2023,720000,Dartmouth,Public School District,13,83,111,12,498.51
+2022,720000,Dartmouth,Public School District,12,123,85,15,503.29
+2024,730000,Dedham,Public School District,15,68,73,1,503.31
+2023,730000,Dedham,Public School District,17,73,66,15,501.69
+2022,730000,Dedham,Public School District,18,64,59,9,505.04
+2024,6450000,Dennis-Yarmouth,Public School District,3,46,80,18,491.88
+2023,6450000,Dennis-Yarmouth,Public School District,11,44,87,16,494.24
+2022,6450000,Dennis-Yarmouth,Public School District,7,41,49,19,497.76
+2024,6500000,Dighton-Rehoboth,Public School District,12,73,53,3,503.43
+2023,6500000,Dighton-Rehoboth,Public School District,22,63,64,9,503.23
+2022,6500000,Dighton-Rehoboth,Public School District,8,63,70,12,502.2
+2024,770000,Douglas,Public School District,7,29,25,1,504.48
+2023,770000,Douglas,Public School District,2,33,22,4,502.11
+2022,770000,Douglas,Public School District,5,48,22,5,504.86
+2024,6550000,Dover-Sherborn,Public School District,60,94,22,0,523.1
+2023,6550000,Dover-Sherborn,Public School District,64,69,21,0,523.37
+2022,6550000,Dover-Sherborn,Public School District,58,89,23,1,521.72
+2024,790000,Dracut,Public School District,11,72,101,16,496.06
+2023,790000,Dracut,Public School District,8,48,95,26,491.48
+2022,790000,Dracut,Public School District,8,70,75,20,499.24
+2024,6580000,Dudley-Charlton Reg,Public School District,22,95,108,8,501.5
+2023,6580000,Dudley-Charlton Reg,Public School District,16,77,91,15,499.55
+2022,6580000,Dudley-Charlton Reg,Public School District,20,85,73,19,503.13
+2024,820000,Duxbury,Public School District,32,122,62,2,510.69
+2023,820000,Duxbury,Public School District,63,121,40,1,518.7
+2022,820000,Duxbury,Public School District,43,128,51,11,513.96
+2024,830000,East Bridgewater,Public School District,6,48,75,7,495.96
+2023,830000,East Bridgewater,Public School District,6,34,57,17,492.18
+2022,830000,East Bridgewater,Public School District,5,63,45,16,500.04
+2024,870000,East Longmeadow,Public School District,33,104,52,7,510.58
+2023,870000,East Longmeadow,Public School District,26,71,68,12,505.41
+2022,870000,East Longmeadow,Public School District,16,93,74,13,504.06
+2024,860000,Easthampton,Public School District,5,25,34,14,494.17
+2023,860000,Easthampton,Public School District,8,44,36,3,502.14
+2022,860000,Easthampton,Public School District,6,34,37,12,497.83
+2024,880000,Easton,Public School District,23,117,85,5,505.11
+2023,880000,Easton,Public School District,26,136,102,4,505.7
+2022,880000,Easton,Public School District,14,125,104,8,503.8
+2024,4520000,Edward M. Kennedy Academy for Health Careers: A Horace Mann Charter Public School (District),Charter District,1,16,44,7,487.87
+2023,4520000,Edward M. Kennedy Academy for Health Careers: A Horace Mann Charter Public School (District),Charter District,0,9,52,11,482.64
+2022,4520000,Edward M. Kennedy Academy for Health Careers: A Horace Mann Charter Public School (District),Charter District,0,9,67,12,484.35
+2024,8170000,Essex North Shore Agricultural and Technical School District,Public School District,64,194,138,24,504.82
+2023,8170000,Essex North Shore Agricultural and Technical School District,Public School District,54,226,126,13,508.2
+2022,8170000,Essex North Shore Agricultural and Technical School District,Public School District,61,199,117,13,508.24
+2024,930000,Everett,Public School District,10,109,244,102,484.84
+2023,930000,Everett,Public School District,10,78,275,115,482.98
+2022,930000,Everett,Public School District,5,76,236,132,483.12
+2024,4100000,Excel Academy Charter (District),Charter District,12,72,69,8,500.37
+2023,4100000,Excel Academy Charter (District),Charter District,11,50,82,18,495.52
+2022,4100000,Excel Academy Charter (District),Charter District,3,50,84,23,493.6
+2024,940000,Fairhaven,Public School District,6,51,72,8,495.97
+2023,940000,Fairhaven,Public School District,9,47,78,11,494.68
+2022,940000,Fairhaven,Public School District,11,52,51,10,503.08
+2024,950000,Fall River,Public School District,15,88,316,178,480.08
+2023,950000,Fall River,Public School District,17,97,266,134,484.68
+2022,950000,Fall River,Public School District,15,101,188,169,484.97
+2024,960000,Falmouth,Public School District,12,56,64,16,497.58
+2023,960000,Falmouth,Public School District,23,59,88,11,500.93
+2022,960000,Falmouth,Public School District,22,81,58,11,507.38
+2024,970000,Fitchburg,Public School District,3,42,160,58,482.47
+2023,970000,Fitchburg,Public School District,4,34,145,79,479.45
+2022,970000,Fitchburg,Public School District,6,34,168,77,482.83
+2024,4130000,Four Rivers Charter Public (District),Charter District,1,23,9,2,506
+2023,4130000,Four Rivers Charter Public (District),Charter District,3,24,6,2,509.69
+2022,4130000,Four Rivers Charter Public (District),Charter District,6,14,6,0,513.12
+2024,990000,Foxborough,Public School District,27,97,54,5,509.32
+2023,990000,Foxborough,Public School District,37,79,58,8,509.4
+2022,990000,Foxborough,Public School District,19,100,51,8,510.1
+2024,4460000,Foxborough Regional Charter (District),Charter District,3,30,46,9,492.3
+2023,4460000,Foxborough Regional Charter (District),Charter District,4,28,50,10,492.3
+2022,4460000,Foxborough Regional Charter (District),Charter District,1,36,48,12,492.84
+2024,1000000,Framingham,Public School District,37,166,179,100,493.97
+2023,1000000,Framingham,Public School District,49,171,186,95,495.89
+2022,1000000,Framingham,Public School District,50,190,176,120,497.42
+2024,4780000,Francis W. Parker Charter Essential (District),Charter District,6,34,12,2,509.63
+2023,4780000,Francis W. Parker Charter Essential (District),Charter District,0,33,28,1,501.63
+2022,4780000,Francis W. Parker Charter Essential (District),Charter District,4,35,16,1,508.2
+2024,1010000,Franklin,Public School District,86,183,90,11,514.34
+2023,1010000,Franklin,Public School District,86,219,70,8,515.5
+2022,1010000,Franklin,Public School District,74,232,70,15,514.88
+2024,8180000,Franklin County Regional Vocational Technical,Public School District,8,56,71,9,497.97
+2023,8180000,Franklin County Regional Vocational Technical,Public School District,3,62,78,13,495.31
+2022,8180000,Franklin County Regional Vocational Technical,Public School District,3,48,83,13,493.65
+2024,6650000,Freetown-Lakeville,Public School District,27,89,42,6,512.24
+2023,6650000,Freetown-Lakeville,Public School District,25,63,65,10,505.19
+2022,6650000,Freetown-Lakeville,Public School District,13,91,60,20,502.79
+2024,6700000,Frontier,Public School District,10,33,39,5,502
+2023,6700000,Frontier,Public School District,8,45,30,9,501.92
+2022,6700000,Frontier,Public School District,11,47,22,4,510.61
+2024,1030000,Gardner,Public School District,1,37,94,12,487.88
+2023,1030000,Gardner,Public School District,2,26,86,30,485.05
+2022,1030000,Gardner,Public School District,2,21,61,23,487.66
+2024,6720000,Gateway,Public School District,1,11,20,1,492.85
+2023,6720000,Gateway,Public School District,3,7,11,4,496.29
+2022,6720000,Gateway,Public School District,3,13,22,6,491.67
+2024,1050000,Georgetown,Public School District,14,35,21,2,508.85
+2023,1050000,Georgetown,Public School District,10,18,29,4,502.33
+2022,1050000,Georgetown,Public School District,7,41,17,7,504.47
+2024,6740000,Gill-Montague,Public School District,1,12,26,4,491.84
+2023,6740000,Gill-Montague,Public School District,0,7,27,7,486.98
+2022,6740000,Gill-Montague,Public School District,3,14,24,2,498.93
+2024,4960000,Global Learning Charter Public (District),Charter District,1,16,27,3,492.55
+2023,4960000,Global Learning Charter Public (District),Charter District,0,10,26,3,488.56
+2022,4960000,Global Learning Charter Public (District),Charter District,0,9,18,6,488.82
+2024,1070000,Gloucester,Public School District,17,45,84,31,492.88
+2023,1070000,Gloucester,Public School District,11,38,82,31,489.33
+2022,1070000,Gloucester,Public School District,9,64,98,22,496.4
+2024,1100000,Grafton,Public School District,15,92,85,6,503.35
+2023,1100000,Grafton,Public School District,26,104,77,10,505.19
+2022,1100000,Grafton,Public School District,20,105,50,21,507.96
+2024,1110000,Granby,Public School District,0,19,19,2,502.32
+2023,1110000,Granby,Public School District,2,11,28,0,494.54
+2022,1110000,Granby,Public School District,1,8,30,3,491.14
+2024,39010000,Greater Commonwealth Virtual District,Public School District,1,12,29,9,488.63
+2023,39010000,Greater Commonwealth Virtual District,Public School District,0,14,26,9,487.67
+2022,39010000,Greater Commonwealth Virtual District,Public School District,0,13,33,16,483.87
+2024,8210000,Greater Fall River Regional Vocational Technical,Public School District,18,147,150,20,498.81
+2023,8210000,Greater Fall River Regional Vocational Technical,Public School District,36,172,125,15,504.48
+2022,8210000,Greater Fall River Regional Vocational Technical,Public School District,23,134,145,27,498.91
+2024,8230000,Greater Lawrence Regional Vocational Technical,Public School District,13,127,227,57,490.9
+2023,8230000,Greater Lawrence Regional Vocational Technical,Public School District,12,154,197,45,494.03
+2022,8230000,Greater Lawrence Regional Vocational Technical,Public School District,4,130,225,34,492.61
+2024,8280000,Greater Lowell Regional Vocational Technical,Public School District,30,231,234,35,499
+2023,8280000,Greater Lowell Regional Vocational Technical,Public School District,27,198,292,46,495.54
+2022,8280000,Greater Lowell Regional Vocational Technical,Public School District,11,197,268,73,494.07
+2024,8250000,Greater New Bedford Regional Vocational Technical,Public School District,25,199,247,45,496.06
+2023,8250000,Greater New Bedford Regional Vocational Technical,Public School District,29,233,218,36,499.4
+2022,8250000,Greater New Bedford Regional Vocational Technical,Public School District,46,217,221,36,500.08
+2024,1140000,Greenfield,Public School District,4,13,35,17,484.48
+2023,1140000,Greenfield,Public School District,1,13,51,15,481.68
+2022,1140000,Greenfield,Public School District,1,16,36,14,488.67
+2024,6730000,Groton-Dunstable,Public School District,31,80,44,6,510.2
+2023,6730000,Groton-Dunstable,Public School District,42,87,30,5,515.95
+2022,6730000,Groton-Dunstable,Public School District,30,85,41,8,512.55
+2024,1170000,Hadley,Public School District,6,16,8,0,516.63
+2023,1170000,Hadley,Public School District,5,22,12,1,505.35
+2022,1170000,Hadley,Public School District,8,18,13,4,506.23
+2024,6750000,Hamilton-Wenham,Public School District,20,48,31,0,512.21
+2023,6750000,Hamilton-Wenham,Public School District,23,59,25,1,516.57
+2022,6750000,Hamilton-Wenham,Public School District,24,53,31,8,513.32
+2024,4990000,Hampden Charter School of Science (District),Charter District,4,26,32,1,499.11
+2023,4990000,Hampden Charter School of Science (District),Charter District,3,19,35,8,496.91
+2022,4990000,Hampden Charter School of Science (District),Charter District,3,27,28,4,497.6
+2024,35160000,Hampden Charter School of Science West (District),Charter District,4,20,21,0,502.2
+2023,35160000,Hampden Charter School of Science West (District),Charter District,7,15,19,3,500.02
+2022,35160000,Hampden Charter School of Science West (District),Charter District,6,20,19,4,502.16
+2024,6800000,Hampden-Wilbraham,Public School District,39,128,76,11,508.18
+2023,6800000,Hampden-Wilbraham,Public School District,24,108,89,14,504.69
+2022,6800000,Hampden-Wilbraham,Public School District,34,99,85,12,506.21
+2024,6830000,Hampshire,Public School District,11,32,47,6,500.74
+2023,6830000,Hampshire,Public School District,7,44,39,4,501.4
+2022,6830000,Hampshire,Public School District,5,37,40,7,496.61
+2024,1220000,Hanover,Public School District,28,73,44,2,511.42
+2023,1220000,Hanover,Public School District,27,70,63,5,505.57
+2022,1220000,Hanover,Public School District,23,92,51,9,506.41
+2024,1250000,Harvard,Public School District,33,40,6,4,525.41
+2023,1250000,Harvard,Public School District,23,33,14,3,516.05
+2022,1250000,Harvard,Public School District,30,37,14,2,522.17
+2024,1270000,Hatfield,Public School District,0,13,7,0,504
+2023,1270000,Hatfield,Public School District,1,12,5,0,505.33
+2022,1270000,Hatfield,Public School District,0,9,5,2,498.38
+2024,1280000,Haverhill,Public School District,17,105,216,91,488.85
+2023,1280000,Haverhill,Public School District,19,118,211,74,490.46
+2022,1280000,Haverhill,Public School District,18,118,149,95,491.55
+2024,1310000,Hingham,Public School District,62,132,68,10,512.67
+2023,1310000,Hingham,Public School District,81,114,52,8,519.02
+2022,1310000,Hingham,Public School District,65,159,51,4,516.86
+2024,1330000,Holbrook,Public School District,2,20,30,10,489.84
+2023,1330000,Holbrook,Public School District,2,18,38,4,492.79
+2022,1330000,Holbrook,Public School District,1,25,33,8,496.81
+2024,1360000,Holliston,Public School District,27,100,62,10,508.05
+2023,1360000,Holliston,Public School District,36,97,50,6,512.14
+2022,1360000,Holliston,Public School District,34,89,52,7,511.75
+2024,1370000,Holyoke,Public School District,0,41,150,129,476.05
+2023,1370000,Holyoke,Public School District,6,56,139,117,480.11
+2022,1370000,Holyoke,Public School District,4,37,150,104,478.75
+2024,6030000,Hoosac Valley Regional,Public School District,1,13,34,9,487.67
+2023,6030000,Hoosac Valley Regional,Public School District,1,6,23,8,487.72
+2022,6030000,Hoosac Valley Regional,Public School District,3,12,18,8,491.93
+2024,1380000,Hopedale,Public School District,3,29,27,2,501.87
+2023,1380000,Hopedale,Public School District,6,24,28,3,500.1
+2022,1380000,Hopedale,Public School District,7,36,27,1,506.19
+2024,1390000,Hopkinton,Public School District,118,146,28,10,523.23
+2023,1390000,Hopkinton,Public School District,122,137,44,8,522.61
+2022,1390000,Hopkinton,Public School District,67,137,43,6,517.3
+2024,1410000,Hudson,Public School District,11,60,50,13,500.49
+2023,1410000,Hudson,Public School District,12,48,81,15,494.68
+2022,1410000,Hudson,Public School District,9,64,38,28,499.47
+2024,1420000,Hull,Public School District,8,23,25,5,501
+2023,1420000,Hull,Public School District,5,26,27,3,500.46
+2022,1420000,Hull,Public School District,3,23,21,6,500.29
+2024,4350000,Innovation Academy Charter (District),Charter District,10,44,27,3,504.44
+2023,4350000,Innovation Academy Charter (District),Charter District,13,45,26,7,506.34
+2022,4350000,Innovation Academy Charter (District),Charter District,18,30,30,2,508.21
+2024,1440000,Ipswich,Public School District,17,53,36,6,506.69
+2023,1440000,Ipswich,Public School District,25,53,35,6,510.38
+2022,1440000,Ipswich,Public School District,19,58,37,4,510.97
+2024,6900000,King Philip,Public School District,35,147,78,16,506.96
+2023,6900000,King Philip,Public School District,34,117,83,18,506.26
+2022,6900000,King Philip,Public School District,34,148,82,15,506.41
+2024,4290000,KIPP Academy Lynn Charter (District),Charter District,2,42,63,0,496.6
+2023,4290000,KIPP Academy Lynn Charter (District),Charter District,0,22,88,6,486.83
+2022,4290000,KIPP Academy Lynn Charter (District),Charter District,0,21,72,27,483.65
+2024,1490000,Lawrence,Public School District,9,82,377,227,477
+2023,1490000,Lawrence,Public School District,9,87,329,219,479.09
+2022,1490000,Lawrence,Public School District,1,85,280,267,478.42
+2024,1500000,Lee,Public School District,1,23,13,1,504.32
+2023,1500000,Lee,Public School District,3,16,26,6,492.94
+2022,1500000,Lee,Public School District,1,15,29,8,492.47
+2024,1510000,Leicester,Public School District,7,42,48,9,496.67
+2023,1510000,Leicester,Public School District,6,29,40,5,499.46
+2022,1510000,Leicester,Public School District,10,40,43,8,501.56
+2024,1520000,Lenox,Public School District,13,26,17,1,513.98
+2023,1520000,Lenox,Public School District,8,23,22,1,504.31
+2022,1520000,Lenox,Public School District,10,30,19,1,512.38
+2024,1530000,Leominster,Public School District,28,162,211,35,497.01
+2023,1530000,Leominster,Public School District,23,134,206,49,495.16
+2022,1530000,Leominster,Public School District,20,148,194,52,496.54
+2024,1550000,Lexington,Public School District,268,241,45,10,526.18
+2023,1550000,Lexington,Public School District,285,216,51,9,528.22
+2022,1550000,Lexington,Public School District,225,206,61,16,525.71
+2024,35140000,Libertas Academy Charter School (District),Charter District,0,11,31,5,489.46
+2023,35140000,Libertas Academy Charter School (District),Charter District,1,11,32,14,483.86
+2024,6950000,Lincoln-Sudbury,Public School District,84,209,47,14,515.03
+2023,6950000,Lincoln-Sudbury,Public School District,90,198,77,8,515.57
+2022,6950000,Lincoln-Sudbury,Public School District,70,185,77,17,512.43
+2024,1580000,Littleton,Public School District,30,53,32,4,512.34
+2023,1580000,Littleton,Public School District,39,50,24,3,520.04
+2022,1580000,Littleton,Public School District,38,47,20,7,517.8
+2024,1590000,Longmeadow,Public School District,61,118,50,5,516.41
+2023,1590000,Longmeadow,Public School District,54,103,55,11,513.66
+2022,1590000,Longmeadow,Public School District,45,107,53,10,512.72
+2024,1600000,Lowell,Public School District,45,184,240,213,487.36
+2023,1600000,Lowell,Public School District,31,151,254,177,487.6
+2022,1600000,Lowell,Public School District,44,148,220,153,489.41
+2024,1610000,Ludlow,Public School District,15,81,90,8,499.32
+2023,1610000,Ludlow,Public School District,14,58,97,19,495.74
+2022,1610000,Ludlow,Public School District,8,63,81,21,497.27
+2024,1620000,Lunenburg,Public School District,7,65,37,5,504.47
+2023,1620000,Lunenburg,Public School District,4,43,41,2,503.93
+2022,1620000,Lunenburg,Public School District,8,63,29,7,506.31
+2024,1630000,Lynn,Public School District,22,233,583,252,484.49
+2023,1630000,Lynn,Public School District,32,202,606,315,482.58
+2022,1630000,Lynn,Public School District,14,131,546,329,481.84
+2024,1640000,Lynnfield,Public School District,19,78,30,0,512.39
+2023,1640000,Lynnfield,Public School District,27,63,46,1,510.82
+2022,1640000,Lynnfield,Public School District,11,87,43,1,510.01
+2024,1650000,Malden,Public School District,26,142,125,75,494.07
+2023,1650000,Malden,Public School District,36,123,143,55,496.96
+2022,1650000,Malden,Public School District,20,128,139,74,493.79
+2024,6980000,Manchester Essex Regional,Public School District,9,54,25,2,507.31
+2023,6980000,Manchester Essex Regional,Public School District,23,49,32,2,510.75
+2022,6980000,Manchester Essex Regional,Public School District,13,50,18,3,513.17
+2024,1670000,Mansfield,Public School District,40,121,78,7,507.89
+2023,1670000,Mansfield,Public School District,43,94,75,11,507.24
+2022,1670000,Mansfield,Public School District,33,153,66,12,510.27
+2024,35170000,Map Academy Charter School (District),Charter District,0,3,12,3,486.72
+2023,35170000,Map Academy Charter School (District),Charter District,0,3,16,5,482.54
+2024,1680000,Marblehead,Public School District,47,91,45,7,515.12
+2023,1680000,Marblehead,Public School District,53,117,50,3,516.07
+2022,1680000,Marblehead,Public School District,33,108,59,8,510.32
+2024,1700000,Marlborough,Public School District,9,41,114,35,487.42
+2023,1700000,Marlborough,Public School District,10,39,117,34,487.08
+2022,1700000,Marlborough,Public School District,12,26,82,44,486.17
+2024,1710000,Marshfield,Public School District,28,142,102,14,504.94
+2023,1710000,Marshfield,Public School District,36,165,108,10,505.71
+2022,1710000,Marshfield,Public School District,21,110,105,7,504.34
+2024,7000000,Martha's Vineyard,Public School District,12,67,68,22,496.82
+2023,7000000,Martha's Vineyard,Public School District,13,71,70,14,499.23
+2022,7000000,Martha's Vineyard,Public School District,12,66,54,13,499.99
+2024,4660000,Martha's Vineyard Charter Public School (District),Charter District,2,5,4,3,496.79
+2024,7050000,Masconomet,Public School District,33,135,71,7,509.19
+2023,7050000,Masconomet,Public School District,38,112,53,7,511.69
+2022,7050000,Masconomet,Public School District,35,118,90,5,509.36
+2024,1720000,Mashpee,Public School District,2,37,35,12,495.41
+2023,1720000,Mashpee,Public School District,10,39,42,9,500.16
+2022,1720000,Mashpee,Public School District,8,34,23,10,501.92
+2024,4690000,Match Charter Public School (District),Charter District,0,11,39,5,487.02
+2023,4690000,Match Charter Public School (District),Charter District,2,23,40,5,492.29
+2022,4690000,Match Charter Public School (District),Charter District,0,7,52,13,480.17
+2024,1740000,Maynard,Public School District,13,40,16,5,511.07
+2023,1740000,Maynard,Public School District,7,31,28,6,500.4
+2022,1740000,Maynard,Public School District,5,31,25,3,506.41
+2024,1750000,Medfield,Public School District,50,98,18,1,521.55
+2023,1750000,Medfield,Public School District,67,83,24,0,524.24
+2022,1750000,Medfield,Public School District,56,105,14,1,523.4
+2024,1760000,Medford,Public School District,29,114,106,26,500.54
+2023,1760000,Medford,Public School District,22,91,104,27,497.61
+2022,1760000,Medford,Public School District,28,101,95,54,499.1
+2024,1770000,Medway,Public School District,23,87,30,4,512.07
+2023,1770000,Medway,Public School District,31,68,46,6,510.2
+2022,1770000,Medway,Public School District,29,80,26,4,515.27
+2024,1780000,Melrose,Public School District,36,108,67,8,508.95
+2023,1780000,Melrose,Public School District,34,104,71,7,507.07
+2022,1780000,Melrose,Public School District,27,109,64,9,509.08
+2024,7100000,Mendon-Upton,Public School District,22,57,37,4,509.16
+2023,7100000,Mendon-Upton,Public School District,31,73,42,4,511.67
+2022,7100000,Mendon-Upton,Public School District,18,59,53,21,503.99
+2024,1810000,Methuen,Public School District,22,160,198,67,493.25
+2023,1810000,Methuen,Public School District,39,120,204,60,494.53
+2022,1810000,Methuen,Public School District,24,145,150,61,496.62
+2024,1820000,Middleborough,Public School District,19,85,83,8,502.52
+2023,1820000,Middleborough,Public School District,15,75,84,11,499.74
+2022,1820000,Middleborough,Public School District,11,72,89,17,499.34
+2024,1850000,Milford,Public School District,7,107,150,31,493.32
+2023,1850000,Milford,Public School District,21,78,127,38,493.94
+2022,1850000,Milford,Public School District,4,89,118,42,494.41
+2024,1860000,Millbury,Public School District,3,27,65,9,492.31
+2023,1860000,Millbury,Public School District,5,31,69,15,491.47
+2022,1860000,Millbury,Public School District,2,34,54,15,493.49
+2024,1870000,Millis,Public School District,7,34,20,0,508.39
+2023,1870000,Millis,Public School District,10,30,30,3,504.07
+2022,1870000,Millis,Public School District,1,40,39,4,501.25
+2024,1890000,Milton,Public School District,65,111,58,4,516.05
+2023,1890000,Milton,Public School District,73,115,47,10,517.54
+2022,1890000,Milton,Public School District,67,142,46,12,516.62
+2024,8300000,Minuteman Regional Vocational Technical,Public School District,34,76,43,5,510.07
+2023,8300000,Minuteman Regional Vocational Technical,Public School District,29,92,39,10,509.56
+2022,8300000,Minuteman Regional Vocational Technical,Public School District,13,70,68,7,502.03
+2024,7170000,Mohawk Trail,Public School District,1,9,15,3,493.14
+2023,7170000,Mohawk Trail,Public School District,2,12,20,1,497.43
+2022,7170000,Mohawk Trail,Public School District,2,9,16,6,494.55
+2024,7120000,Monomoy Regional School District,Public School District,24,46,45,11,504.23
+2023,7120000,Monomoy Regional School District,Public School District,6,79,45,5,504.53
+2022,7120000,Monomoy Regional School District,Public School District,5,44,41,8,503.42
+2024,1910000,Monson,Public School District,0,14,14,5,497.23
+2023,1910000,Monson,Public School District,1,12,12,2,497.85
+2022,1910000,Monson,Public School District,1,13,21,3,497.05
+2024,8320000,Montachusett Regional Vocational Technical,Public School District,46,177,114,12,506.92
+2023,8320000,Montachusett Regional Vocational Technical,Public School District,36,173,125,7,506.15
+2022,8320000,Montachusett Regional Vocational Technical,Public School District,38,169,90,15,508.22
+2024,7150000,Mount Greylock,Public School District,19,24,20,2,512.12
+2023,7150000,Mount Greylock,Public School District,11,27,29,1,507.85
+2022,7150000,Mount Greylock,Public School District,9,46,36,2,505.6
+2024,4700000,Mystic Valley Regional Charter (District),Charter District,26,56,13,0,520.28
+2023,4700000,Mystic Valley Regional Charter (District),Charter District,20,38,21,0,515.05
+2022,4700000,Mystic Valley Regional Charter (District),Charter District,23,55,29,0,513.96
+2024,1970000,Nantucket,Public School District,20,60,57,8,504.34
+2023,1970000,Nantucket,Public School District,19,48,47,6,504.38
+2022,1970000,Nantucket,Public School District,11,44,44,12,501.74
+2024,7200000,Narragansett,Public School District,6,20,49,10,493.52
+2023,7200000,Narragansett,Public School District,3,33,42,5,496.3
+2022,7200000,Narragansett,Public School District,1,24,34,6,496.2
+2024,7250000,Nashoba,Public School District,44,87,50,6,513.81
+2023,7250000,Nashoba,Public School District,42,103,44,8,514.15
+2022,7250000,Nashoba,Public School District,46,101,54,5,513.78
+2024,8520000,Nashoba Valley Regional Vocational Technical,Public School District,10,63,93,26,494.53
+2023,8520000,Nashoba Valley Regional Vocational Technical,Public School District,11,68,85,21,496.2
+2022,8520000,Nashoba Valley Regional Vocational Technical,Public School District,7,55,76,25,493.01
+2024,1980000,Natick,Public School District,129,176,95,9,517.44
+2023,1980000,Natick,Public School District,105,170,86,8,516.67
+2022,1980000,Natick,Public School District,50,207,97,12,511.96
+2024,6600000,Nauset,Public School District,14,62,81,1,501.39
+2023,6600000,Nauset,Public School District,14,89,84,6,501.9
+2022,6600000,Nauset,Public School District,13,78,67,6,504.41
+2024,1990000,Needham,Public School District,97,221,78,16,514.69
+2023,1990000,Needham,Public School District,58,207,139,9,508.27
+2022,1990000,Needham,Public School District,70,253,77,11,514.34
+2024,4440000,Neighborhood House Charter (District),Charter District,0,10,27,14,479.19
+2023,4440000,Neighborhood House Charter (District),Charter District,0,25,28,8,494.68
+2022,4440000,Neighborhood House Charter (District),Charter District,1,13,25,15,487.15
+2024,2010000,New Bedford,Public School District,8,101,247,255,477.6
+2023,2010000,New Bedford,Public School District,6,87,278,237,478.32
+2022,2010000,New Bedford,Public School District,10,62,221,275,474.35
+2024,35130000,New Heights Charter School of Brockton (District),Charter District,0,11,71,17,480.19
+2023,35130000,New Heights Charter School of Brockton (District),Charter District,0,16,70,22,481.78
+2022,35130000,New Heights Charter School of Brockton (District),Charter District,0,12,47,23,483.01
+2024,2040000,Newburyport,Public School District,31,83,65,2,510.41
+2023,2040000,Newburyport,Public School District,31,102,50,3,511.37
+2022,2040000,Newburyport,Public School District,32,104,49,6,512.1
+2024,2070000,Newton,Public School District,342,404,139,15,522.04
+2023,2070000,Newton,Public School District,250,450,171,19,517.97
+2022,2070000,Newton,Public School District,94,467,259,27,509.85
+2024,9150000,Norfolk County Agricultural,Public School District,5,70,66,1,500.3
+2023,9150000,Norfolk County Agricultural,Public School District,6,65,67,2,499.69
+2022,9150000,Norfolk County Agricultural,Public School District,6,63,66,10,499.43
+2024,2090000,North Adams,Public School District,3,11,32,7,490.34
+2023,2090000,North Adams,Public School District,1,11,46,23,478.67
+2022,2090000,North Adams,Public School District,2,9,31,18,482.93
+2024,2110000,North Andover,Public School District,50,157,114,10,507.85
+2023,2110000,North Andover,Public School District,54,139,109,13,508.54
+2022,2110000,North Andover,Public School District,52,165,82,9,511.77
+2024,2120000,North Attleborough,Public School District,24,111,74,8,506.15
+2023,2120000,North Attleborough,Public School District,42,129,100,18,506.37
+2022,2120000,North Attleborough,Public School District,17,135,87,25,503.59
+2024,2150000,North Brookfield,Public School District,0,4,10,5,483.5
+2023,2150000,North Brookfield,Public School District,0,4,7,3,485.21
+2022,2150000,North Brookfield,Public School District,0,8,15,6,487.93
+2024,7350000,North Middlesex,Public School District,15,83,69,11,502.44
+2023,7350000,North Middlesex,Public School District,26,82,78,14,503.11
+2022,7350000,North Middlesex,Public School District,19,93,50,6,508.39
+2024,2170000,North Reading,Public School District,39,101,29,3,517.29
+2023,2170000,North Reading,Public School District,47,75,35,3,517.41
+2022,2170000,North Reading,Public School District,20,60,38,6,509
+2024,2100000,Northampton,Public School District,41,100,58,7,511.6
+2023,2100000,Northampton,Public School District,55,106,46,11,514.31
+2022,2100000,Northampton,Public School District,19,79,57,28,501.74
+2024,4060000,Northampton-Smith Vocational Agricultural,Public School District,5,57,59,15,495.95
+2023,4060000,Northampton-Smith Vocational Agricultural,Public School District,7,52,67,6,497.92
+2022,4060000,Northampton-Smith Vocational Agricultural,Public School District,2,42,70,14,492.51
+2024,7300000,Northboro-Southboro,Public School District,83,131,42,4,521.29
+2023,7300000,Northboro-Southboro,Public School District,111,137,28,5,524.01
+2022,7300000,Northboro-Southboro,Public School District,86,149,49,13,517.83
+2024,2140000,Northbridge,Public School District,6,41,64,11,495.02
+2023,2140000,Northbridge,Public School District,4,30,62,5,494.51
+2022,2140000,Northbridge,Public School District,3,44,45,11,500.28
+2024,8530000,Northeast Metropolitan Regional Vocational Technical,Public School District,4,108,186,18,493.2
+2023,8530000,Northeast Metropolitan Regional Vocational Technical,Public School District,6,84,185,17,492.85
+2022,8530000,Northeast Metropolitan Regional Vocational Technical,Public School District,4,71,179,36,490.33
+2024,8510000,Northern Berkshire Regional Vocational Technical,Public School District,13,47,64,8,498.91
+2023,8510000,Northern Berkshire Regional Vocational Technical,Public School District,10,49,71,8,497.48
+2022,8510000,Northern Berkshire Regional Vocational Technical,Public School District,6,48,55,7,498.17
+2024,2180000,Norton,Public School District,12,74,70,8,500.72
+2023,2180000,Norton,Public School District,21,57,66,6,502.97
+2022,2180000,Norton,Public School District,7,81,55,14,503.54
+2024,2190000,Norwell,Public School District,24,94,20,1,515.75
+2023,2190000,Norwell,Public School District,21,65,56,1,508.51
+2022,2190000,Norwell,Public School District,33,94,22,6,516.9
+2024,2200000,Norwood,Public School District,10,76,72,30,496.34
+2023,2200000,Norwood,Public School District,17,73,84,34,495.22
+2022,2200000,Norwood,Public School District,19,66,94,31,496.43
+2024,8550000,Old Colony Regional Vocational Technical,Public School District,9,59,55,2,502.22
+2023,8550000,Old Colony Regional Vocational Technical,Public School District,4,43,78,3,495.35
+2022,8550000,Old Colony Regional Vocational Technical,Public School District,5,48,76,9,498.2
+2024,7400000,Old Rochester,Public School District,14,68,51,4,504.15
+2023,7400000,Old Rochester,Public School District,15,49,67,3,501.71
+2022,7400000,Old Rochester,Public School District,17,83,37,2,511.38
+2024,2260000,Oxford,Public School District,7,26,49,4,496.42
+2023,2260000,Oxford,Public School District,0,15,53,19,480.65
+2022,2260000,Oxford,Public School District,5,15,52,13,489.74
+2024,2270000,Palmer,Public School District,1,4,36,8,481.96
+2023,2270000,Palmer,Public School District,4,24,24,7,497.28
+2022,2270000,Palmer,Public School District,0,18,24,11,493.21
+2024,8600000,Pathfinder Regional Vocational Technical,Public School District,4,51,78,21,492.34
+2023,8600000,Pathfinder Regional Vocational Technical,Public School District,3,46,90,14,491.1
+2022,8600000,Pathfinder Regional Vocational Technical,Public School District,1,39,71,29,487.46
+2023,35010000,Paulo Freire Social Justice Charter School (District),Charter District,0,1,7,5,476.46
+2022,35010000,Paulo Freire Social Justice Charter School (District),Charter District,0,3,9,16,472.39
+2024,2290000,Peabody,Public School District,14,96,164,38,492.4
+2023,2290000,Peabody,Public School District,12,72,196,46,488.28
+2022,2290000,Peabody,Public School District,9,100,162,70,491.45
+2024,2310000,Pembroke,Public School District,30,76,47,4,509.99
+2023,2310000,Pembroke,Public School District,25,72,72,6,505.49
+2022,2310000,Pembroke,Public School District,16,94,60,3,508.1
+2024,7450000,Pentucket,Public School District,4,75,46,2,503.71
+2023,7450000,Pentucket,Public School District,15,69,63,2,503.88
+2022,7450000,Pentucket,Public School District,15,70,49,3,508.13
+2024,4940000,Pioneer Charter School of Science (District),Charter District,6,34,15,0,510.29
+2023,4940000,Pioneer Charter School of Science (District),Charter District,14,34,9,0,516.67
+2022,4940000,Pioneer Charter School of Science (District),Charter District,9,27,12,1,512.45
+2024,35060000,Pioneer Charter School of Science II (District),Charter District,13,39,11,0,517.11
+2023,35060000,Pioneer Charter School of Science II (District),Charter District,10,18,21,1,507.3
+2022,35060000,Pioneer Charter School of Science II (District),Charter District,8,31,13,2,511.93
+2024,7500000,Pioneer Valley,Public School District,0,3,7,3,487.92
+2023,7500000,Pioneer Valley,Public School District,1,15,15,0,499.03
+2022,7500000,Pioneer Valley,Public School District,1,10,20,5,490.88
+2024,4970000,Pioneer Valley Chinese Immersion Charter (District),Charter District,9,16,7,0,516.59
+2023,4970000,Pioneer Valley Chinese Immersion Charter (District),Charter District,12,14,11,1,515.42
+2022,4970000,Pioneer Valley Chinese Immersion Charter (District),Charter District,4,15,4,2,511.32
+2024,4790000,Pioneer Valley Performing Arts Charter Public (District),Charter District,5,27,23,4,500.03
+2023,4790000,Pioneer Valley Performing Arts Charter Public (District),Charter District,1,22,23,6,495.56
+2022,4790000,Pioneer Valley Performing Arts Charter Public (District),Charter District,6,25,16,4,502.53
+2024,2360000,Pittsfield,Public School District,9,82,181,65,486.7
+2023,2360000,Pittsfield,Public School District,9,67,217,67,485.62
+2022,2360000,Pittsfield,Public School District,7,78,182,80,486.49
+2024,2390000,Plymouth,Public School District,9,136,333,30,491.09
+2023,2390000,Plymouth,Public School District,5,125,397,41,488.64
+2022,2390000,Plymouth,Public School District,21,238,236,50,499.22
+2024,4870000,Prospect Hill Academy Charter (District),Charter District,1,28,32,5,497.14
+2023,4870000,Prospect Hill Academy Charter (District),Charter District,1,26,36,5,494.29
+2022,4870000,Prospect Hill Academy Charter (District),Charter District,4,16,45,13,491.86
+2024,7530000,Quabbin,Public School District,5,51,52,11,497.02
+2023,7530000,Quabbin,Public School District,3,52,45,9,498.31
+2022,7530000,Quabbin,Public School District,4,56,50,12,499.26
+2024,7780000,Quaboag Regional,Public School District,3,33,38,4,497
+2023,7780000,Quaboag Regional,Public School District,5,32,26,10,498.59
+2022,7780000,Quaboag Regional,Public School District,2,31,36,7,497.82
+2024,2430000,Quincy,Public School District,100,255,221,102,500.77
+2023,2430000,Quincy,Public School District,95,276,227,67,502.81
+2022,2430000,Quincy,Public School District,95,238,228,64,503.35
+2024,7550000,Ralph C Mahar,Public School District,0,8,48,17,478.29
+2023,7550000,Ralph C Mahar,Public School District,1,15,51,4,487.82
+2022,7550000,Ralph C Mahar,Public School District,1,17,27,4,493.06
+2024,2440000,Randolph,Public School District,4,32,85,42,482.31
+2023,2440000,Randolph,Public School District,4,24,66,23,486.66
+2022,2440000,Randolph,Public School District,4,27,41,21,490
+2024,2460000,Reading,Public School District,54,109,81,10,510.62
+2023,2460000,Reading,Public School District,41,93,98,10,506.21
+2022,2460000,Reading,Public School District,30,151,87,16,506.81
+2024,2480000,Revere,Public School District,31,143,198,63,494.18
+2023,2480000,Revere,Public School District,30,149,247,73,492.92
+2022,2480000,Revere,Public School District,15,133,148,52,496.98
+2024,4830000,Rising Tide Charter Public (District),Charter District,8,23,18,5,504.48
+2023,4830000,Rising Tide Charter Public (District),Charter District,1,19,30,4,495.19
+2022,4830000,Rising Tide Charter Public (District),Charter District,2,19,30,3,496.94
+2024,2510000,Rockland,Public School District,21,69,43,8,507.01
+2023,2510000,Rockland,Public School District,11,57,45,8,502.74
+2022,2510000,Rockland,Public School District,5,56,39,11,502.28
+2024,2520000,Rockport,Public School District,6,20,21,4,501.49
+2023,2520000,Rockport,Public School District,3,13,21,4,494.59
+2022,2520000,Rockport,Public School District,2,29,31,5,500.57
+2024,4840000,Roxbury Preparatory Charter (District),Charter District,2,16,46,36,479.58
+2023,4840000,Roxbury Preparatory Charter (District),Charter District,0,17,69,39,480.18
+2022,4840000,Roxbury Preparatory Charter (District),Charter District,1,26,72,39,485.57
+2024,2580000,Salem,Public School District,26,55,78,26,498.38
+2023,2580000,Salem,Public School District,7,36,115,45,485.61
+2022,2580000,Salem,Public School District,4,32,69,44,487.08
+2024,4850000,Salem Academy Charter (District),Charter District,5,23,26,1,501.58
+2023,4850000,Salem Academy Charter (District),Charter District,9,35,25,1,506.33
+2022,4850000,Salem Academy Charter (District),Charter District,1,35,23,8,500.93
+2024,2610000,Sandwich,Public School District,15,58,42,8,504.15
+2023,2610000,Sandwich,Public School District,18,62,34,10,507.1
+2022,2610000,Sandwich,Public School District,19,56,45,6,506.14
+2024,2620000,Saugus,Public School District,7,55,72,24,493.59
+2023,2620000,Saugus,Public School District,15,50,61,25,496.69
+2022,2620000,Saugus,Public School District,6,45,71,19,495.33
+2024,2640000,Scituate,Public School District,28,77,44,3,511.19
+2023,2640000,Scituate,Public School District,26,93,71,10,506.42
+2022,2640000,Scituate,Public School District,29,110,54,7,511.67
+2024,2650000,Seekonk,Public School District,6,54,38,6,502.13
+2023,2650000,Seekonk,Public School District,16,76,44,8,504.97
+2022,2650000,Seekonk,Public School District,16,71,25,7,509.63
+2024,2660000,Sharon,Public School District,101,113,57,9,520.53
+2023,2660000,Sharon,Public School District,96,113,44,10,518.38
+2022,2660000,Sharon,Public School District,38,125,80,12,509.63
+2024,8710000,Shawsheen Valley Regional Vocational Technical,Public School District,30,134,107,21,502.68
+2023,8710000,Shawsheen Valley Regional Vocational Technical,Public School District,46,154,102,15,506.35
+2022,8710000,Shawsheen Valley Regional Vocational Technical,Public School District,35,147,129,18,502.87
+2024,2710000,Shrewsbury,Public School District,113,226,121,8,514.35
+2023,2710000,Shrewsbury,Public School District,93,209,105,12,513.77
+2022,2710000,Shrewsbury,Public School District,78,177,155,19,508.73
+2024,7600000,Silver Lake,Public School District,22,98,101,20,499.5
+2023,7600000,Silver Lake,Public School District,16,103,122,13,498.66
+2022,7600000,Silver Lake,Public School District,4,92,137,6,498.13
+2024,4740000,Sizer School: A North Central Charter Essential (District),Charter District,1,9,25,6,490.32
+2023,4740000,Sizer School: A North Central Charter Essential (District),Charter District,2,10,22,7,491.37
+2022,4740000,Sizer School: A North Central Charter Essential (District),Charter District,5,8,25,14,488.85
+2024,7630000,Somerset Berkley Regional School District,Public School District,26,101,106,9,503.16
+2023,7630000,Somerset Berkley Regional School District,Public School District,12,80,111,12,499.27
+2022,7630000,Somerset Berkley Regional School District,Public School District,5,119,91,30,500.31
+2024,2740000,Somerville,Public School District,30,93,117,52,495.22
+2023,2740000,Somerville,Public School District,38,96,139,50,495.88
+2022,2740000,Somerville,Public School District,26,89,104,60,494.83
+2024,2780000,South Hadley,Public School District,10,46,37,5,502
+2023,2780000,South Hadley,Public School District,9,41,63,12,494.87
+2022,2780000,South Hadley,Public School District,11,45,53,12,498.17
+2024,8290000,South Middlesex Regional Vocational Technical,Public School District,21,81,102,10,499.97
+2023,8290000,South Middlesex Regional Vocational Technical,Public School District,8,82,105,10,496.9
+2022,8290000,South Middlesex Regional Vocational Technical,Public School District,8,69,96,26,494.74
+2024,4880000,South Shore Charter Public (District),Charter District,1,26,50,4,493.15
+2023,4880000,South Shore Charter Public (District),Charter District,2,22,44,7,492.93
+2022,4880000,South Shore Charter Public (District),Charter District,4,18,37,9,493.96
+2024,8730000,South Shore Regional Vocational Technical,Public School District,12,64,80,0,502
+2023,8730000,South Shore Regional Vocational Technical,Public School District,7,67,79,2,499.59
+2022,8730000,South Shore Regional Vocational Technical,Public School District,7,75,70,4,502.74
+2024,2770000,Southbridge,Public School District,0,7,41,46,469.28
+2023,2770000,Southbridge,Public School District,0,5,49,55,470.3
+2022,2770000,Southbridge,Public School District,1,8,32,38,473.64
+2024,8720000,Southeastern Regional Vocational Technical,Public School District,22,180,165,4,501.9
+2023,8720000,Southeastern Regional Vocational Technical,Public School District,19,127,206,11,496.39
+2022,8720000,Southeastern Regional Vocational Technical,Public School District,7,122,206,36,495.06
+2024,7650000,Southern Berkshire,Public School District,6,13,15,1,505.91
+2023,7650000,Southern Berkshire,Public School District,4,20,13,5,501.85
+2022,7650000,Southern Berkshire,Public School District,2,11,10,3,501.04
+2024,8760000,Southern Worcester County Regional Vocational School District,Public School District,20,110,142,7,499.34
+2023,8760000,Southern Worcester County Regional Vocational School District,Public School District,11,98,168,12,495.44
+2022,8760000,Southern Worcester County Regional Vocational School District,Public School District,12,117,132,15,500.72
+2024,7660000,Southwick-Tolland-Granville Regional School District,Public School District,7,40,47,7,498.61
+2023,7660000,Southwick-Tolland-Granville Regional School District,Public School District,2,25,57,6,492.22
+2022,7660000,Southwick-Tolland-Granville Regional School District,Public School District,3,25,58,4,495.2
+2024,7670000,Spencer-E Brookfield,Public School District,7,29,37,11,498.84
+2023,7670000,Spencer-E Brookfield,Public School District,3,19,44,9,491.04
+2022,7670000,Spencer-E Brookfield,Public School District,3,23,28,15,492.22
+2024,2810000,Springfield,Public School District,25,220,869,353,482.19
+2023,2810000,Springfield,Public School District,23,211,893,408,481.3
+2022,2810000,Springfield,Public School District,10,171,719,490,479.88
+2024,4410000,Springfield International Charter (District),Charter District,2,18,55,11,486.59
+2023,4410000,Springfield International Charter (District),Charter District,2,24,46,17,488.46
+2022,4410000,Springfield International Charter (District),Charter District,1,29,45,19,491.09
+2024,2840000,Stoneham,Public School District,21,60,66,14,500.76
+2023,2840000,Stoneham,Public School District,18,59,52,6,505.1
+2022,2840000,Stoneham,Public School District,18,50,59,11,502.18
+2024,2850000,Stoughton,Public School District,17,103,69,23,502.54
+2023,2850000,Stoughton,Public School District,10,109,107,27,496.55
+2022,2850000,Stoughton,Public School District,30,99,81,22,503.37
+2024,4890000,Sturgis Charter Public (District),Charter District,36,92,64,1,509.78
+2023,4890000,Sturgis Charter Public (District),Charter District,29,112,47,3,511.47
+2022,4890000,Sturgis Charter Public (District),Charter District,12,91,69,8,505.54
+2024,2900000,Sutton,Public School District,18,45,21,0,513.67
+2023,2900000,Sutton,Public School District,3,29,45,2,498.08
+2022,2900000,Sutton,Public School District,3,46,38,2,503.72
+2024,2910000,Swampscott,Public School District,36,83,36,2,514.73
+2023,2910000,Swampscott,Public School District,20,65,45,9,504.81
+2022,2910000,Swampscott,Public School District,21,76,38,6,511.35
+2024,2920000,Swansea,Public School District,20,41,61,6,502.54
+2023,2920000,Swansea,Public School District,17,59,37,3,507.89
+2022,2920000,Swansea,Public School District,11,53,74,10,500.18
+2024,7700000,Tantasqua,Public School District,17,127,129,16,500.42
+2023,7700000,Tantasqua,Public School District,26,100,152,12,500.35
+2022,7700000,Tantasqua,Public School District,17,110,133,15,500.25
+2024,2930000,Taunton,Public School District,26,155,214,76,491.61
+2023,2930000,Taunton,Public School District,23,126,241,67,490.73
+2022,2930000,Taunton,Public School District,21,158,186,92,493.26
+2024,39020000,TEC Connections Academy Commonwealth Virtual School District,Public School District,6,46,89,28,490.21
+2023,39020000,TEC Connections Academy Commonwealth Virtual School District,Public School District,10,49,80,23,491.96
+2022,39020000,TEC Connections Academy Commonwealth Virtual School District,Public School District,2,40,37,21,496.69
+2024,2950000,Tewksbury,Public School District,11,74,85,4,501.15
+2023,2950000,Tewksbury,Public School District,12,78,67,6,503.43
+2022,2950000,Tewksbury,Public School District,19,82,78,10,504.73
+2024,8780000,Tri-County Regional Vocational Technical,Public School District,17,129,86,11,503.23
+2023,8780000,Tri-County Regional Vocational Technical,Public School District,11,121,79,7,503.17
+2022,8780000,Tri-County Regional Vocational Technical,Public School District,3,107,98,16,499.07
+2024,7730000,Triton,Public School District,12,62,52,8,504.01
+2023,7730000,Triton,Public School District,12,57,78,13,498.15
+2022,7730000,Triton,Public School District,10,47,57,14,500.71
+2024,3010000,Tyngsborough,Public School District,18,60,27,4,509.79
+2023,3010000,Tyngsborough,Public School District,15,44,30,3,508.31
+2022,3010000,Tyngsborough,Public School District,15,39,26,5,507.54
+2024,8790000,Upper Cape Cod Regional Vocational Technical,Public School District,11,103,91,0,500.84
+2023,8790000,Upper Cape Cod Regional Vocational Technical,Public School District,7,58,103,9,493.98
+2022,8790000,Upper Cape Cod Regional Vocational Technical,Public School District,5,51,97,24,493.09
+2024,3040000,Uxbridge,Public School District,10,35,48,3,501.85
+2023,3040000,Uxbridge,Public School District,7,41,50,6,499.77
+2022,3040000,Uxbridge,Public School District,0,46,50,5,498.73
+2024,4980000,Veritas Preparatory Charter School (District),Charter District,2,17,50,8,488.21
+2024,7750000,Wachusett,Public School District,34,180,190,20,501.54
+2023,7750000,Wachusett,Public School District,46,193,208,16,502.92
+2022,7750000,Wachusett,Public School District,23,181,242,17,499.66
+2024,3050000,Wakefield,Public School District,21,114,63,4,507.69
+2023,3050000,Wakefield,Public School District,33,77,84,3,506.74
+2022,3050000,Wakefield,Public School District,25,92,53,9,508.62
+2024,3070000,Walpole,Public School District,47,113,52,9,512.41
+2023,3070000,Walpole,Public School District,37,111,70,5,509.33
+2022,3070000,Walpole,Public School District,6,122,98,8,504.32
+2024,3080000,Waltham,Public School District,23,119,186,56,491.7
+2023,3080000,Waltham,Public School District,26,105,164,46,494.16
+2022,3080000,Waltham,Public School District,13,104,171,61,492.37
+2024,3090000,Ware,Public School District,0,16,27,11,490.94
+2023,3090000,Ware,Public School District,1,22,37,9,490.2
+2022,3090000,Ware,Public School District,2,18,33,11,490.84
+2024,3100000,Wareham,Public School District,0,20,67,12,487.21
+2023,3100000,Wareham,Public School District,1,16,48,20,486.56
+2022,3100000,Wareham,Public School District,0,12,49,25,482.24
+2024,3140000,Watertown,Public School District,21,57,77,18,498.46
+2023,3140000,Watertown,Public School District,15,77,80,14,500.17
+2022,3140000,Watertown,Public School District,5,58,82,14,496.16
+2024,3150000,Wayland,Public School District,64,101,30,2,520.53
+2023,3150000,Wayland,Public School District,66,117,39,0,519
+2022,3150000,Wayland,Public School District,57,111,35,6,518.33
+2024,3160000,Webster,Public School District,0,7,48,14,479.99
+2023,3160000,Webster,Public School District,1,10,51,23,480.12
+2022,3160000,Webster,Public School District,0,5,31,17,480.33
+2024,3170000,Wellesley,Public School District,112,162,56,5,521.33
+2023,3170000,Wellesley,Public School District,114,144,56,4,520.92
+2022,3170000,Wellesley,Public School District,53,190,84,8,514.05
+2024,3220000,West Boylston,Public School District,7,30,20,2,504.08
+2023,3220000,West Boylston,Public School District,2,16,25,4,493.47
+2022,3220000,West Boylston,Public School District,1,24,31,1,500.88
+2024,3230000,West Bridgewater,Public School District,0,28,58,7,489.84
+2023,3230000,West Bridgewater,Public School District,3,30,44,6,495.13
+2022,3230000,West Bridgewater,Public School District,3,53,30,3,506.26
+2024,3320000,West Springfield,Public School District,36,111,101,13,504.61
+2023,3320000,West Springfield,Public School District,37,124,88,14,506.2
+2022,3320000,West Springfield,Public School District,16,124,97,21,502.1
+2024,3210000,Westborough,Public School District,84,130,49,13,515.92
+2023,3210000,Westborough,Public School District,101,147,41,4,521.59
+2022,3210000,Westborough,Public School District,71,147,50,7,517.81
+2024,3250000,Westfield,Public School District,8,102,206,42,490.25
+2023,3250000,Westfield,Public School District,9,88,237,43,488.81
+2022,3250000,Westfield,Public School District,9,63,241,60,487.93
+2024,3260000,Westford,Public School District,115,179,38,5,522.93
+2023,3260000,Westford,Public School District,110,192,53,3,520.59
+2022,3260000,Westford,Public School District,113,202,39,10,521.21
+2024,3300000,Weston,Public School District,48,68,29,2,519.69
+2023,3300000,Weston,Public School District,41,76,40,1,515.82
+2022,3300000,Weston,Public School District,24,90,32,2,515.11
+2024,3310000,Westport,Public School District,4,29,28,5,498.15
+2023,3310000,Westport,Public School District,8,24,47,4,498.18
+2022,3310000,Westport,Public School District,6,32,26,8,502.91
+2024,3350000,Westwood,Public School District,51,95,40,7,514.55
+2023,3350000,Westwood,Public School District,53,108,42,4,516.07
+2022,3350000,Westwood,Public School District,42,120,64,4,513.36
+2024,3360000,Weymouth,Public School District,72,146,132,47,503.13
+2023,3360000,Weymouth,Public School District,45,135,145,40,500.72
+2022,3360000,Weymouth,Public School District,41,166,138,38,500.84
+2024,7800000,Whitman-Hanson,Public School District,14,110,98,15,500.32
+2023,7800000,Whitman-Hanson,Public School District,28,87,101,24,500.9
+2022,7800000,Whitman-Hanson,Public School District,21,91,82,26,501.76
+2024,8850000,Whittier Regional Vocational Technical,Public School District,12,154,121,6,502.62
+2023,8850000,Whittier Regional Vocational Technical,Public School District,10,101,178,19,494.48
+2022,8850000,Whittier Regional Vocational Technical,Public School District,10,169,116,15,502.98
+2024,3420000,Wilmington,Public School District,16,91,38,9,506.71
+2023,3420000,Wilmington,Public School District,12,66,40,6,506.29
+2022,3420000,Wilmington,Public School District,17,73,53,15,505.01
+2024,3430000,Winchendon,Public School District,1,27,30,5,494.68
+2023,3430000,Winchendon,Public School District,1,24,32,9,491.84
+2022,3430000,Winchendon,Public School District,0,14,28,10,490.16
+2024,3440000,Winchester,Public School District,97,186,59,7,518.19
+2023,3440000,Winchester,Public School District,107,142,49,7,521.32
+2022,3440000,Winchester,Public School District,92,177,52,6,519.02
+2024,3460000,Winthrop,Public School District,10,58,49,9,501.27
+2023,3460000,Winthrop,Public School District,5,35,79,5,493.71
+2022,3460000,Winthrop,Public School District,4,47,55,16,497.85
+2024,3470000,Woburn,Public School District,51,92,90,22,505.25
+2023,3470000,Woburn,Public School District,35,122,112,28,501.01
+2022,3470000,Woburn,Public School District,28,110,96,24,501.09
+2024,3480000,Worcester,Public School District,61,358,771,286,488.27
+2023,3480000,Worcester,Public School District,51,308,881,398,484.15
+2022,3480000,Worcester,Public School District,44,356,722,514,485.31
