@@ -21,7 +21,7 @@ params.initialSalary =80000; %[control:slider:39e6]{"position":[23,28]}
 params.contributionRate =15; %[control:slider:604c]{"position":[26,28]}
 %[text] ### Start Investment Year
 %[text] What year will you start investing after you've started work?  
-params.startYear =30; %[control:slider:060a]{"position":[19,21]}
+params.startyear =30; %[control:slider:060a]{"position":[19,21]}
 %[text] ## Investment Strategy
 %[text] Use a mixture of stocks, bonds, and savings to create your portfolio.
 %%
