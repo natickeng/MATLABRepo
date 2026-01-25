@@ -1,4 +1,7 @@
-function guessIndex = getBestGuess(remainingIndices, allWordIndices, matchCodes, guessNumber, guessHistoryIndices)
+% ---------------------------------------------------------
+% FILE 1: getBestGuess.m
+% ---------------------------------------------------------
+function guessIndex = getBestGuess(remainingIndices, allWordIndices, matchCodes, guessNumber, guessHistoryIndices, initProb)
 % GETBESTGUESS - Selects the best word to guess based on Entropy.
 %
 % Inputs:
@@ -7,51 +10,75 @@ function guessIndex = getBestGuess(remainingIndices, allWordIndices, matchCodes,
 %   matchCodes          - The precomputed matrix of feedback codes.
 %   guessNumber         - Integer, which guess we are on (1, 2, 3...).
 %   guessHistoryIndices - Vector of indices of words already guessed.
+%   initProb            - (Optional) Precomputed probabilities for the first guess.
 %
 % Output:
 %   guessIndex - The index of the selected word in the dictionary.
 %
 % Developed with the assistance of Google Gemini
 
-    % --- Strategy: Aggressive vs. Conservative ---
-    % If we are early in the game (Guesses 1 or 2), we search the ENTIRE
-    % dictionary (allWordIndices) to find the word that splits the remaining
-    % set best, even if that word cannot be the answer.
-    % If we are late in the game (Guess 3+), we only guess words that
-    % could actually be the answer (remainingIndices) to ensure we win.
+    % --- Strategy: Global vs Local Search ---
     
-    if guessNumber <= 2
+    % GUESS 1: Speed Optimization
+    % Calculating entropy for 12,000 words against 12,000 solutions is slow.
+    % We use the pre-calculated probability vector passed in as 'initProb'.
+    if guessNumber == 1
+        if nargin < 6 || isempty(initProb)
+            % Fallback if initProb not provided (shouldn't happen in testbench)
+            % Just pick a known good starter to save time.
+            guessIndex = allWordIndices(1); 
+            return;
+        else
+            probMat = initProb;
+            candidateIndices = allWordIndices;
+        end
+
+    % GUESS 2: The "Burner" Phase
+    % We have filtered the list (e.g., 500 words remain).
+    % We want to find the best "burner" from the ENTIRE dictionary to 
+    % split these 500 words.
+    % We compare ALL candidates against REMAINING solutions.
+    elseif guessNumber == 2
         candidateIndices = allWordIndices;
+        
+        % MATRIX SLICING IS CRITICAL FOR SPEED
+        % Rows: All Candidates (12,000)
+        % Cols: Remaining Solutions (~500)
+        % Matrix Size: ~6 million elements (Fast for accumarray)
+        currentMatchCodes = matchCodes(candidateIndices, remainingIndices);
+        probMat = getProbabilities(currentMatchCodes);
+
+    % GUESS 3+: The "Winning" Phase
+    % Now we just want to win. We only look at words that could be the answer.
+    % We compare REMAINING candidates against REMAINING solutions.
     else
         candidateIndices = remainingIndices;
+        
+        % Rows: Remaining Candidates (~50)
+        % Cols: Remaining Solutions (~50)
+        % Matrix Size: ~2500 elements (Instant)
+        currentMatchCodes = matchCodes(candidateIndices, remainingIndices);
+        probMat = getProbabilities(currentMatchCodes);
     end
     
-    % --- Step 1: Calculate Probabilities ---
-    % We need to know how the remaining words would be split up by every
-    % possible candidate guess.
-    % We pass ONLY the columns corresponding to 'remainingIndices' to the
-    % probability function, because we only care about distinguishing between
-    % the words that are left.
-    currentMatchCodes = matchCodes(candidateIndices, remainingIndices);
-    probMat = getProbabilities(currentMatchCodes);
-    
-    % --- Step 2: Calculate Entropy (Bits) ---
-    % Entropy = p * log2(1/p). Higher entropy means better information.
-    % We replace 0s with eps (epsilon) to avoid log(0) errors.
+    % --- Calculate Entropy (Bits) ---
     probMat(probMat == 0) = eps;
     entropyMatrix = probMat .* log2(1 ./ probMat);
+    expectedBits = sum(entropyMatrix, 1); 
     
-    % Sum the entropy for each word to get its total expected information.
-    expectedBits = sum(entropyMatrix, 1); % Sum down the columns (observations) to get score per word
-    
-    % --- Step 3: Pick the Best Word ---
-    % We want the word with the maximum information.
+    % --- Pick the Best Word ---
     [~, sortedIndices] = sort(expectedBits, 'descend');
     
-    % Loop through sorted candidates to find the best one that hasn't been guessed yet.
     for i = 1:length(sortedIndices)
         bestLocalIndex = sortedIndices(i);
-        actualGuessIndex = candidateIndices(bestLocalIndex);
+        
+        % Map local index back to global dictionary index
+        if guessNumber == 1
+             % initProb is already aligned with allWordIndices
+             actualGuessIndex = allWordIndices(bestLocalIndex);
+        else
+             actualGuessIndex = candidateIndices(bestLocalIndex);
+        end
         
         if ~ismember(actualGuessIndex, guessHistoryIndices)
             guessIndex = actualGuessIndex;
@@ -59,6 +86,6 @@ function guessIndex = getBestGuess(remainingIndices, allWordIndices, matchCodes,
         end
     end
     
-    % Fallback (should theoretically never reach here if logic is sound)
+    % Fallback
     guessIndex = candidateIndices(1);
 end

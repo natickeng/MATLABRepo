@@ -12,10 +12,10 @@
 
 %% 0. CONFIGURATION
 % Set this flag to 'true' to run a quick test on a subset of words.
-isTestMode = false;
+isTestMode = true;
 
 % If isTestMode is true, this number determines how many words to test.
-numTestWords = 100;
+numTestWords = 50;
 
 %% 1. SETUP
 % clc;

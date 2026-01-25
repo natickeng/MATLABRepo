@@ -1,4 +1,7 @@
-%% REFRACTORED WORDLE TESTBENCH V01
+% ---------------------------------------------------------
+% FILE 4: testbench.m
+% ---------------------------------------------------------
+%% REFRACTORED WORDLE TESTBENCH V03 (Restored Performance)
 % This script tests the decoupled student functions:
 % 1. getBestGuess()
 % 2. filterWordList()
@@ -21,16 +24,14 @@ if exist('possible_words.txt', 'file')
     xx = readtable("possible_words.txt","ReadVariableNames", false);
     solutions = xx.Var1;
 else
-    % Fallback if text file missing, use first 100 words of wordstr
     warning('possible_words.txt not found. Using subset of dictionary.');
     solutions = wordstr(1:100);
 end
 
-% Indices for the full dictionary
 allWordIndices = 1:numel(wordstr);
 
 %% 2. CONFIGURATION
-numTestWords = 50; % Set to -1 for ALL words
+numTestWords = 500; % Set to -1 for ALL words
 if numTestWords == -1
     testIndices = 1:numel(solutions);
 else
@@ -60,50 +61,60 @@ for i = 1:length(testIndices)
     while ~solved
         numGuesses = numGuesses + 1;
         
-        % A. STUDENT FUNCTION: Pick a guess
-        % We pass the current state to the student's logic
-        guessIndex = getBestGuess(remainingIndices, allWordIndices, matchCodes, numGuesses, guessHistoryIndices);
+        % A. PICK GUESS (Strategy)
+        % We now pass 'initProb' to handle the first guess instantly.
+        guessIndex = getBestGuess(remainingIndices, allWordIndices, matchCodes, numGuesses, guessHistoryIndices, initProb);
         
-        % Update History
         guessHistoryIndices(end+1) = guessIndex;
         
-        % B. TESTBENCH: Calculate Feedback (The "Oracle")
-        % In a real game, the user would input this. Here, we look it up.
-        % The matchCodes matrix stores the result of (Guess vs Solution).
+        % B. ORACLE (Feedback)
         feedbackCode = matchCodes(guessIndex, targetIndex);
         
-        % Check for Win (242 is the code for all Green/22222)
         if feedbackCode == 242
             solved = true;
             break;
         end
         
-        % C. STUDENT FUNCTION: Filter the list
+        % C. UPDATE LIST (Mechanics)
         remainingIndices = filterWordList(remainingIndices, guessIndex, feedbackCode, matchCodes);
         
-        % Safety break
         if isempty(remainingIndices)
             error('Word list became empty! Logic error in filterWordList.');
         end
-        if numGuesses > 10
+        if numGuesses > 15
             break; % Fail safe
         end
     end
     
     guessDistribution(i) = numGuesses;
-    
-    % Progress bar
-    if mod(i, 10) == 0
-        fprintf('.');
+    if mod(i, 100) == 0
+        fprintf('+');
+    elseif mod(i, 10) == 0
+        fprintf('.'); 
     end
 end
 toc;
 fprintf('\n');
 
-%% 4. RESULTS
+%% 4. RESULTS & GRADING
 avgGuesses = mean(guessDistribution);
 fprintf('Average Guesses: %.4f\n', avgGuesses);
+
+if avgGuesses < 3.5
+    score = "A+ (Oracle Tier)";
+elseif avgGuesses < 3.7
+    score = "A (Excellent)";
+elseif avgGuesses < 4.0
+    score = "B (Very Good)";
+elseif avgGuesses < 4.5
+    score = "C (Good)";
+else
+    score = "Needs Improvement";
+end
+
+fprintf('Score: %s\n', score);
+
 histogram(guessDistribution);
-title('Wordle Solver Performance');
+title(['Wordle Performance: ' char(score)]);
 xlabel('Guesses');
 ylabel('Frequency');
