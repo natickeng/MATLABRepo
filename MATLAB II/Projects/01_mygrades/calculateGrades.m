@@ -12,14 +12,9 @@ function gradeTable = calculateGrades(cats, grades)
 
     % Ensure string columns are treated as categorical for easier comparison
     % Unconditionally convert to handle cellstr, string, or existing categorical
-    if ~iscategorical(cats.Category)
-        cats.Category = categorical(cats.Category);
-    end
+    cats.Category = categorical(cats.Category);
+    grades.Category = categorical(grades.Category);
     
-    if ~iscategorical(grades.Category)
-        grades.Category = categorical(grades.Category);
-    end
-
     % Use groupsummary to calculate total points earned and possible per category
     % This replaces the loop with a vectorized operation
     catStats = groupsummary(grades, 'Category', 'sum', {'PointsEarned', 'PointsPossible'});
